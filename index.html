@@ -1,0 +1,2846 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>For Fatima 💗</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link
+    href="https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+>
+
+
+<style>
+
+/* =====================================================
+   RESET
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    width:100%;
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    font-family:"Fuzzy Bubbles",cursive;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #ffe7f1,
+            #f8b6d2 45%,
+            #efa1c4 100%
+        );
+
+    color:#8e2450;
+}
+
+
+/* =====================================================
+   FLOATING HEARTS
+===================================================== */
+
+.hearts{
+
+    position:fixed;
+
+    inset:0;
+
+    width:100%;
+    height:100%;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:1;
+}
+
+.heart{
+
+    position:absolute;
+
+    bottom:-60px;
+
+    font-size:22px;
+
+    opacity:0;
+
+    animation:floatHeart linear infinite;
+}
+
+@keyframes floatHeart{
+
+    0%{
+        transform:translate3d(0,0,0) rotate(0deg);
+        opacity:0;
+    }
+
+    15%{
+        opacity:.7;
+    }
+
+    80%{
+        opacity:.7;
+    }
+
+    100%{
+        transform:translate3d(0,-115vh,0) rotate(25deg);
+        opacity:0;
+    }
+}
+
+
+/* =====================================================
+   WELCOME SCREEN
+===================================================== */
+
+#welcomeScreen{
+
+    position:fixed;
+
+    inset:0;
+
+    width:100%;
+    height:100vh;
+
+    z-index:10000;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    overflow:hidden;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #ffeaf3 0%,
+            #f8b6d2 50%,
+            #e995bd 100%
+        );
+
+    transition:
+        opacity 1s ease,
+        visibility 1s ease;
+}
+
+#welcomeScreen.hide{
+
+    opacity:0;
+
+    visibility:hidden;
+}
+
+
+.welcomeContent{
+
+    position:relative;
+
+    z-index:2;
+
+    padding:20px;
+
+    animation:welcomeAppear 1s ease;
+}
+
+@keyframes welcomeAppear{
+
+    from{
+        opacity:0;
+        transform:translateY(30px) scale(.92);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+}
+
+
+/* =====================================================
+   WELCOME HEART
+===================================================== */
+
+.bigHeart{
+
+    font-size:78px;
+
+    margin-bottom:20px;
+
+    animation:heartbeat 1.5s ease-in-out infinite;
+}
+
+@keyframes heartbeat{
+
+    0%,100%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.15);
+    }
+}
+
+
+/* =====================================================
+   WELCOME TITLE
+===================================================== */
+
+#welcomeTitle{
+
+    min-height:70px;
+
+    font-size:
+        clamp(35px,8vw,70px);
+
+    font-weight:700;
+
+    color:#b51f59;
+
+    text-shadow:
+        0 4px 15px
+        rgba(181,31,89,.18);
+}
+
+#welcomeSubtitle{
+
+    margin-top:8px;
+
+    font-family:"Poppins",sans-serif;
+
+    font-size:
+        clamp(14px,3vw,20px);
+
+    color:#8e2450;
+
+    opacity:.9;
+}
+
+
+/* =====================================================
+   LOADING LINE
+===================================================== */
+
+.welcomeLine{
+
+    width:180px;
+
+    height:3px;
+
+    margin:30px auto;
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+    background:rgba(181,31,89,.15);
+}
+
+.welcomeLine span{
+
+    display:block;
+
+    width:0;
+
+    height:100%;
+
+    background:#b51f59;
+
+    animation:loading 4s linear forwards;
+}
+
+@keyframes loading{
+
+    from{
+        width:0;
+    }
+
+    to{
+        width:100%;
+    }
+}
+
+
+/* =====================================================
+   APOLOGY PAGE
+===================================================== */
+
+#apologyPage{
+
+    min-height:100vh;
+
+    width:100%;
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    padding:30px 20px;
+
+    position:relative;
+
+    z-index:2;
+}
+
+#apologyPage.show{
+
+    display:flex;
+
+    animation:pageAppear .8s ease;
+}
+
+@keyframes pageAppear{
+
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+/* =====================================================
+   APOLOGY CARD
+===================================================== */
+
+.apologyCard{
+
+    width:min(900px,100%);
+
+    padding:clamp(30px,6vw,65px);
+
+    text-align:center;
+
+    background:rgba(255,255,255,.72);
+
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.8);
+
+    border-radius:35px;
+
+    box-shadow:
+        0 25px 70px
+        rgba(142,36,80,.16);
+}
+
+.apologyHeart{
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+    animation:heartbeat 1.5s infinite;
+}
+
+.apologyCard h1{
+
+    font-size:
+        clamp(35px,7vw,60px);
+
+    color:#b51f59;
+
+    margin-bottom:30px;
+}
+
+.apologyCard p{
+
+    font-family:"Poppins",sans-serif;
+
+    font-size:
+        clamp(15px,2.5vw,19px);
+
+    line-height:2;
+
+    color:#63344a;
+
+    max-width:760px;
+
+    margin:auto;
+}
+
+
+/* =====================================================
+   QUESTION BUTTON
+===================================================== */
+
+.questionOpenBtn{
+
+    margin-top:38px;
+
+    padding:15px 32px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#b51f59;
+
+    color:white;
+
+    font-family:"Fuzzy Bubbles",cursive;
+
+    font-size:17px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 10px 25px
+        rgba(181,31,89,.25);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+.questionOpenBtn:hover{
+
+    transform:translateY(-3px) scale(1.04);
+
+    box-shadow:
+        0 15px 35px
+        rgba(181,31,89,.35);
+}
+
+
+/* =====================================================
+   QUESTION PAGE
+===================================================== */
+
+#questionPage{
+
+    min-height:100vh;
+
+    width:100%;
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    padding:25px;
+
+    position:relative;
+
+    z-index:2;
+
+    overflow:hidden;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #ffeaf3 0%,
+            #f8b6d2 50%,
+            #efa1c4 100%
+        );
+}
+
+#questionPage.show{
+
+    display:flex;
+
+    animation:questionAppear .7s ease;
+}
+
+@keyframes questionAppear{
+
+    from{
+        opacity:0;
+        transform:scale(.97);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+
+/* =====================================================
+   QUESTION CARD
+===================================================== */
+
+.questionCard{
+
+    width:min(850px,100%);
+
+    min-height:470px;
+
+    padding:45px 35px;
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.75);
+
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.85);
+
+    border-radius:35px;
+
+    box-shadow:
+        0 25px 70px
+        rgba(142,36,80,.18);
+}
+
+.questionHeart{
+
+    font-size:65px;
+
+    margin-bottom:20px;
+
+    animation:heartbeat 1.5s infinite;
+}
+
+.questionCard h2{
+
+    font-size:
+        clamp(30px,6vw,55px);
+
+    color:#a91e56;
+
+    margin-bottom:45px;
+}
+
+
+/* =====================================================
+   BUTTON AREA
+===================================================== */
+
+.questionButtons{
+
+    width:100%;
+
+    height:100px;
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:25px;
+}
+
+
+/* =====================================================
+   ANSWER BUTTON
+===================================================== */
+
+.answerBtn{
+
+    border:none;
+
+    padding:14px 32px;
+
+    min-width:120px;
+
+    border-radius:50px;
+
+    font-family:"Fuzzy Bubbles",cursive;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    -webkit-tap-highlight-color:transparent;
+
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+
+/* =====================================================
+   YES
+===================================================== */
+
+#yesBtn{
+
+    background:#b51f59;
+
+    color:white;
+
+    box-shadow:
+        0 8px 25px
+        rgba(181,31,89,.25);
+
+    position:relative;
+
+    z-index:10;
+}
+
+#yesBtn:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:
+        0 12px 30px
+        rgba(181,31,89,.35);
+}
+
+
+/* =====================================================
+   NO
+===================================================== */
+
+#noBtn{
+
+    background:white;
+
+    color:#a91e56;
+
+    border:2px solid #e5a2bd;
+
+    position:relative;
+
+    z-index:20;
+
+    white-space:nowrap;
+}
+
+
+/* =====================================================
+   MOVING NO
+===================================================== */
+
+#noBtn.moving{
+
+    position:absolute;
+
+    left:50%;
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    transition:
+        left .16s ease-out,
+        top .16s ease-out;
+
+    z-index:50;
+}
+
+#noBtn.moving:hover{
+
+    transform:
+        translate(-50%,-50%)
+        scale(1.04);
+}
+
+
+/* =====================================================
+   FUNNY MESSAGE
+===================================================== */
+
+#funnyMessage{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:20000;
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:30px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #ffeaf3,
+            #f5adca
+        );
+}
+
+#funnyMessage.show{
+
+    display:flex;
+
+    animation:messageAppear .5s ease;
+}
+
+@keyframes messageAppear{
+
+    from{
+        opacity:0;
+        transform:scale(.85);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+.funnyEmoji{
+
+    font-size:75px;
+
+    margin-bottom:25px;
+
+    animation:shakeEmoji .6s ease;
+}
+
+@keyframes shakeEmoji{
+
+    0%,100%{
+        transform:rotate(0);
+    }
+
+    25%{
+        transform:rotate(-12deg);
+    }
+
+    75%{
+        transform:rotate(12deg);
+    }
+}
+
+#funnyMessage h2{
+
+    max-width:850px;
+
+    font-size:
+        clamp(27px,6vw,55px);
+
+    color:#a91e56;
+
+    line-height:1.35;
+}
+
+
+/* =====================================================
+   BAD MESSAGE
+===================================================== */
+
+#badMessage{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:20000;
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:30px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #ffe7f1,
+            #efa1c4
+        );
+}
+
+#badMessage.show{
+
+    display:flex;
+
+    animation:badPageAppear .7s ease;
+}
+
+@keyframes badPageAppear{
+
+    from{
+        opacity:0;
+        transform:scale(.75);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+.badEmoji{
+
+    font-size:75px;
+
+    margin-bottom:20px;
+}
+
+#badMessage h1{
+
+    font-size:
+        clamp(35px,8vw,70px);
+
+    color:#a91e56;
+}
+
+#badMessage p{
+
+    margin-top:20px;
+
+    font-size:
+        clamp(17px,3vw,25px);
+
+    color:#63344a;
+}
+
+
+/* =====================================================
+   ALBUM PAGE
+===================================================== */
+
+#albumPage{
+
+    min-height:100vh;
+
+    width:100%;
+
+    display:none;
+
+    padding:60px 20px 100px;
+
+    position:relative;
+
+    z-index:2;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #ffeaf3,
+            #f8b6d2 55%,
+            #efa1c4
+        );
+}
+
+#albumPage.show{
+
+    display:block;
+
+    animation:albumAppear .8s ease;
+}
+
+@keyframes albumAppear{
+
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+/* =====================================================
+   ALBUM TITLE
+===================================================== */
+
+.albumTitle{
+
+    text-align:center;
+
+    margin-bottom:50px;
+}
+
+.albumHeart{
+
+    font-size:55px;
+
+    margin-bottom:10px;
+
+    animation:heartbeat 1.5s infinite;
+}
+
+.albumTitle h1{
+
+    font-size:
+        clamp(35px,7vw,60px);
+
+    color:#a91e56;
+
+    text-shadow:
+        0 4px 15px
+        rgba(169,30,86,.15);
+}
+
+.albumTitle p{
+
+    margin-top:12px;
+
+    font-family:"Poppins",sans-serif;
+
+    font-size:
+        clamp(14px,2vw,17px);
+
+    color:#63344a;
+}
+
+
+/* =====================================================
+   ALBUM GRID
+===================================================== */
+
+.album{
+
+    width:min(1100px,100%);
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:25px;
+}
+
+
+/* =====================================================
+   PHOTO CARD
+===================================================== */
+
+.photo{
+
+    background:#fff;
+
+    padding:10px 10px 18px;
+
+    border-radius:15px;
+
+    box-shadow:
+        0 12px 30px
+        rgba(100,30,60,.15);
+
+    opacity:0;
+
+    transform:
+        translateY(35px)
+        rotate(var(--rotation));
+
+    will-change:
+        transform,
+        opacity;
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+.photo.visible{
+
+    animation:
+        photoAppear .65s ease forwards;
+}
+
+@keyframes photoAppear{
+
+    from{
+        opacity:0;
+        transform:
+            translateY(35px)
+            rotate(var(--rotation));
+    }
+
+    to{
+        opacity:1;
+        transform:
+            translateY(0)
+            rotate(var(--rotation));
+    }
+}
+
+.photo:hover{
+
+    transform:
+        translateY(-7px)
+        rotate(0deg)
+        scale(1.015);
+
+    box-shadow:
+        0 20px 40px
+        rgba(100,30,60,.22);
+}
+
+.photo img{
+
+    display:block;
+
+    width:100%;
+
+    aspect-ratio:1 / 1;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:transform .25s ease;
+}
+
+.photo:hover img{
+
+    transform:scale(1.015);
+}
+
+.photo p{
+
+    text-align:center;
+
+    margin-top:12px;
+
+    color:#8e2450;
+
+    font-size:15px;
+}
+
+
+/* =====================================================
+   ALBUM END
+===================================================== */
+
+.albumEnd{
+
+    text-align:center;
+
+    margin-top:55px;
+
+    font-size:
+        clamp(18px,3vw,25px);
+
+    color:#a91e56;
+
+    opacity:.9;
+}
+
+
+/* =====================================================
+   DOWN ARROW
+===================================================== */
+
+.downArrow{
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    margin-top:50px;
+
+    font-size:48px;
+
+    color:#a91e56;
+
+    animation:arrowBounce 1.4s ease-in-out infinite;
+
+    user-select:none;
+}
+
+@keyframes arrowBounce{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(12px);
+    }
+}
+
+
+/* =====================================================
+   MORE LOVE TEXT
+===================================================== */
+
+.moreLove{
+
+    text-align:center;
+
+    margin-top:30px;
+
+    margin-bottom:18px;
+
+    font-size:
+        clamp(20px,4vw,30px);
+
+    color:#a91e56;
+
+    font-weight:700;
+
+    animation:moreLoveAppear .8s ease;
+}
+
+@keyframes moreLoveAppear{
+
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+/* =====================================================
+   NEXT PAGE BUTTON
+===================================================== */
+
+.nextPageBtn{
+
+    display:block;
+
+    margin:0 auto;
+
+    padding:16px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#b51f59;
+
+    color:white;
+
+    font-family:"Fuzzy Bubbles",cursive;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 10px 30px
+        rgba(181,31,89,.25);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+.nextPageBtn:hover{
+
+    transform:
+        translateY(-4px)
+        scale(1.05);
+
+    box-shadow:
+        0 15px 35px
+        rgba(181,31,89,.35);
+}
+
+
+/* =====================================================
+   EXISTING FULLSCREEN PHOTO VIEWER
+===================================================== */
+
+#imageViewer{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:50000;
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    padding:25px;
+
+    background:
+        rgba(30,10,20,.9);
+
+    backdrop-filter:blur(7px);
+
+    -webkit-backdrop-filter:blur(7px);
+}
+
+#imageViewer.show{
+
+    display:flex;
+
+    animation:viewerAppear .25s ease;
+}
+
+@keyframes viewerAppear{
+
+    from{
+        opacity:0;
+    }
+
+    to{
+        opacity:1;
+    }
+}
+
+#viewerImage{
+
+    max-width:88vw;
+
+    max-height:86vh;
+
+    object-fit:contain;
+
+    border-radius:15px;
+
+    box-shadow:
+        0 20px 70px
+        rgba(0,0,0,.5);
+
+    user-select:none;
+}
+
+#closeViewer{
+
+    position:absolute;
+
+    top:20px;
+    right:25px;
+
+    width:48px;
+    height:48px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:white;
+
+    color:#a91e56;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    z-index:5;
+}
+
+#previousImage,
+#nextImage{
+
+    position:absolute;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:55px;
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.9);
+
+    color:#a91e56;
+
+    font-size:40px;
+
+    line-height:1;
+
+    cursor:pointer;
+
+    z-index:5;
+
+    transition:
+        transform .2s ease,
+        background .2s ease;
+}
+
+#previousImage{
+
+    left:25px;
+}
+
+#nextImage{
+
+    right:25px;
+}
+
+#previousImage:hover,
+#nextImage:hover{
+
+    background:white;
+
+    transform:
+        translateY(-50%)
+        scale(1.08);
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:700px){
+
+    #welcomeScreen{
+        padding:20px;
+    }
+
+    .bigHeart{
+        font-size:65px;
+    }
+
+    #welcomeTitle{
+        font-size:
+            clamp(32px,10vw,55px);
+    }
+
+    #welcomeSubtitle{
+        font-size:14px;
+    }
+
+    .apologyCard{
+
+        padding:35px 22px;
+
+        border-radius:28px;
+    }
+
+    .apologyCard h1{
+
+        font-size:
+            clamp(32px,9vw,50px);
+    }
+
+    .apologyCard p{
+
+        font-size:14px;
+
+        line-height:1.9;
+    }
+
+    .questionOpenBtn{
+
+        padding:14px 25px;
+
+        font-size:15px;
+    }
+
+    #questionPage{
+
+        padding:18px;
+    }
+
+    .questionCard{
+
+        min-height:450px;
+
+        padding:30px 18px;
+
+        border-radius:28px;
+    }
+
+    .questionHeart{
+        font-size:55px;
+    }
+
+    .questionCard h2{
+
+        font-size:
+            clamp(27px,8vw,42px);
+
+        margin-bottom:35px;
+    }
+
+    .questionButtons{
+
+        height:120px;
+
+        gap:12px;
+    }
+
+    .answerBtn{
+
+        min-width:105px;
+
+        padding:12px 22px;
+
+        font-size:16px;
+    }
+
+    #noBtn.moving{
+
+        transition:
+            left .14s ease-out,
+            top .14s ease-out,
+            transform .12s ease;
+    }
+
+    #funnyMessage h2{
+
+        font-size:
+            clamp(25px,8vw,40px);
+    }
+
+    #badMessage h1{
+
+        font-size:
+            clamp(35px,10vw,55px);
+    }
+
+    #badMessage p{
+
+        font-size:17px;
+
+        line-height:1.6;
+    }
+
+    #albumPage{
+
+        padding:45px 15px 70px;
+    }
+
+    .album{
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+        gap:15px;
+    }
+
+    .photo{
+
+        padding:
+            8px 8px 14px;
+    }
+
+    .photo p{
+        font-size:13px;
+    }
+
+    .downArrow{
+
+        margin-top:40px;
+
+        font-size:40px;
+    }
+
+    .moreLove{
+
+        padding:0 15px;
+
+        font-size:20px;
+    }
+
+    .nextPageBtn{
+
+        padding:14px 27px;
+
+        font-size:16px;
+    }
+
+    #viewerImage{
+
+        max-width:94vw;
+
+        max-height:80vh;
+    }
+
+    #previousImage,
+    #nextImage{
+
+        width:44px;
+        height:44px;
+
+        font-size:30px;
+    }
+
+    #previousImage{
+        left:8px;
+    }
+
+    #nextImage{
+        right:8px;
+    }
+
+    #closeViewer{
+
+        top:12px;
+        right:12px;
+
+        width:42px;
+        height:42px;
+
+        font-size:24px;
+    }
+}
+
+
+/* =====================================================
+   SMALL PHONES
+===================================================== */
+
+@media(max-width:430px){
+
+    .questionCard{
+
+        min-height:430px;
+
+        padding:25px 15px;
+    }
+
+    .questionButtons{
+
+        height:130px;
+    }
+
+    .answerBtn{
+
+        min-width:95px;
+
+        padding:11px 18px;
+
+        font-size:15px;
+    }
+
+    .album{
+
+        grid-template-columns:1fr;
+    }
+
+    .albumTitle{
+
+        margin-bottom:35px;
+    }
+
+}
+
+
+/* =====================================================
+   REDUCE MOTION
+===================================================== */
+
+@media(prefers-reduced-motion:reduce){
+
+    *,
+    *::before,
+    *::after{
+
+        animation-duration:.01ms !important;
+
+        animation-iteration-count:1 !important;
+
+        scroll-behavior:auto !important;
+
+        transition-duration:.01ms !important;
+    }
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     FLOATING HEARTS
+===================================================== -->
+
+<div class="hearts">
+
+    <div class="heart"
+         style="left:5%;animation-duration:9s;">
+        💗
+    </div>
+
+    <div class="heart"
+         style="left:15%;animation-duration:12s;animation-delay:2s;">
+        💕
+    </div>
+
+    <div class="heart"
+         style="left:27%;animation-duration:10s;animation-delay:1s;">
+        💗
+    </div>
+
+    <div class="heart"
+         style="left:40%;animation-duration:13s;animation-delay:3s;">
+        💖
+    </div>
+
+    <div class="heart"
+         style="left:55%;animation-duration:11s;">
+        💕
+    </div>
+
+    <div class="heart"
+         style="left:68%;animation-duration:14s;animation-delay:2s;">
+        💗
+    </div>
+
+    <div class="heart"
+         style="left:80%;animation-duration:10s;">
+        💖
+    </div>
+
+    <div class="heart"
+         style="left:92%;animation-duration:13s;animation-delay:1s;">
+        💕
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     WELCOME SCREEN
+===================================================== -->
+
+<section id="welcomeScreen">
+
+    <div class="welcomeContent">
+
+        <div class="bigHeart">
+            💗
+        </div>
+
+        <h1 id="welcomeTitle"></h1>
+
+        <p id="welcomeSubtitle">
+            I made something for you...
+        </p>
+
+        <div class="welcomeLine">
+            <span></span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     APOLOGY PAGE
+===================================================== -->
+
+<section id="apologyPage">
+
+    <div class="apologyCard">
+
+        <div class="apologyHeart">
+            💗
+        </div>
+
+        <h1>
+            I'm Sorry, Fatima
+        </h1>
+
+        <p>
+
+            I know I scolded you earlier,
+            and honestly, I shouldn't have done that.
+
+            <br><br>
+
+            I don't want this little website to be
+            just a simple "sorry".
+
+            I wanted to make something that reminds you
+            of all the silly moments, the good memories,
+            and all those little things that make our
+            memories special.
+
+            <br><br>
+
+            So this is my tiny way of saying...
+
+            <br><br>
+
+            <strong>
+                I'm really sorry. 💗
+            </strong>
+
+            <br><br>
+
+            But before you get to the memories,
+            there is one very important question
+            that needs to be answered.
+
+        </p>
+
+        <button
+            class="questionOpenBtn"
+            id="questionOpenBtn">
+
+            Answer one question 💗
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     QUESTION PAGE
+===================================================== -->
+
+<section id="questionPage">
+
+    <div class="questionCard">
+
+        <div class="questionHeart">
+            💗
+        </div>
+
+        <h2>
+            Is Fatima cute? 👀
+        </h2>
+
+        <div class="questionButtons">
+
+            <button
+                class="answerBtn"
+                id="yesBtn">
+
+                YES 💗
+
+            </button>
+
+            <button
+                class="answerBtn"
+                id="noBtn">
+
+                NO 😐
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FIRST NO MESSAGE
+===================================================== -->
+
+<div id="funnyMessage">
+
+    <div class="funnyEmoji">
+        😭
+    </div>
+
+    <h2>
+
+        No, ap 'no' keh rahi hain howwww,
+        ganda baby 😭
+
+    </h2>
+
+</div>
+
+
+<!-- =====================================================
+     SECOND NO MESSAGE
+===================================================== -->
+
+<div id="badMessage">
+
+    <div class="badEmoji">
+        😭
+    </div>
+
+    <h1>
+        Very Bad
+    </h1>
+
+    <p>
+        meri pyari shi Fatima,
+        Badahzeeb dunya 😭
+    </p>
+
+</div>
+
+
+<!-- =====================================================
+     ALBUM PAGE
+===================================================== -->
+
+<section id="albumPage">
+
+    <div class="albumTitle">
+
+        <div class="albumHeart">
+            💗
+        </div>
+
+        <h1>
+            Our Memories
+        </h1>
+
+        <p>
+            Some little moments worth keeping forever.
+        </p>
+
+    </div>
+
+
+    <div class="album">
+
+
+        <div class="photo" style="--rotation:-1deg;">
+            <img src="img (1).png" alt="Memory 1">
+        </div>
+
+        <div class="photo" style="--rotation:1deg;">
+            <img src="img (2).png" alt="Memory 2">
+        </div>
+
+        <div class="photo" style="--rotation:-1deg;">
+            <img src="img (3).png" alt="Memory 3">
+        </div>
+
+        <div class="photo" style="--rotation:1deg;">
+            <img src="img (4).png" alt="Memory 4">
+        </div>
+
+        <div class="photo" style="--rotation:-1deg;">
+            <img src="img (5).png" alt="Memory 5">
+        </div>
+
+        <div class="photo" style="--rotation:1deg;">
+            <img src="img (6).png" alt="Memory 6">
+        </div>
+
+        <div class="photo" style="--rotation:-1deg;">
+            <img src="img (7).png" alt="Memory 7">
+        </div>
+
+        <div class="photo" style="--rotation:1deg;">
+            <img src="img (8).png" alt="Memory 8">
+        </div>
+
+        <div class="photo" style="--rotation:-1deg;">
+            <img src="img (9).png" alt="Memory 9">
+        </div>
+
+        <div class="photo" style="--rotation:1deg;">
+            <img src="img (10).png" alt="Memory 10">
+        </div>
+
+        <div class="photo" style="--rotation:-1deg;">
+            <img src="img (11).png" alt="Memory 11">
+        </div>
+
+        <div class="photo" style="--rotation:1deg;">
+            <img src="img (12).png" alt="Memory 12">
+        </div>
+
+        <div class="photo" style="--rotation:-1deg;">
+            <img src="img (13).png" alt="Memory 13">
+        </div>
+
+        <div class="photo" style="--rotation:1deg;">
+            <img src="img (14).png" alt="Memory 14">
+        </div>
+
+        <div class="photo" style="--rotation:-1deg;">
+            <img src="img (15).png" alt="Memory 15">
+        </div>
+
+        <div class="photo" style="--rotation:1deg;">
+            <img src="img (16).png" alt="Memory 16">
+        </div>
+
+        <div class="photo" style="--rotation:-1deg;">
+            <img src="img (17).png" alt="Memory 17">
+        </div>
+
+        <div class="photo" style="--rotation:1deg;">
+            <img src="img (18).jpg" alt="Memory 18">
+        </div>
+
+        <div class="photo" style="--rotation:-1deg;">
+            <img src="img (2).jpg" alt="Memory 19">
+        </div>
+
+        <div class="photo" style="--rotation:1deg;">
+            <img src="img (3).jpg" alt="Memory 20">
+        </div>
+
+        <div class="photo" style="--rotation:-1deg;">
+            <img src="img (4).jpg" alt="Memory 21">
+        </div>
+
+        <div class="photo" style="--rotation:1deg;">
+            <img src="img (5).jpg" alt="Memory 22">
+        </div>
+
+        <div class="photo" style="--rotation:-1deg;">
+            <img src="img (6).jpg" alt="Memory 23">
+        </div>
+
+        <div class="photo" style="--rotation:1deg;">
+            <img src="img (7).jpg" alt="Memory 24">
+        </div>
+
+        <div class="photo" style="--rotation:-1deg;">
+            <img src="img (8).jpg" alt="Memory 25">
+        </div>
+
+        <div class="photo" style="--rotation:1deg;">
+            <img src="img (9).jpg" alt="Memory 26">
+        </div>
+
+        <div class="photo" style="--rotation:-1deg;">
+            <img src="img (10).jpg" alt="Memory 27">
+        </div>
+
+        <div class="photo" style="--rotation:1deg;">
+            <img src="img (11).jpg" alt="Memory 28">
+        </div>
+
+        <div class="photo" style="--rotation:-1deg;">
+            <img src="img (12).jpg" alt="Memory 29">
+        </div>
+
+        <div class="photo" style="--rotation:1deg;">
+            <img src="img (13).jpg" alt="Memory 30">
+        </div>
+
+        <div class="photo" style="--rotation:-1deg;">
+            <img src="img (14).jpg" alt="Memory 31">
+        </div>
+
+        <div class="photo" style="--rotation:1deg;">
+            <img src="img (15).jpg" alt="Memory 32">
+        </div>
+
+
+    </div>
+
+
+    <!-- =================================================
+         END OF ALBUM
+    ================================================== -->
+
+    
+
+
+    <!-- DOWN ARROW -->
+
+    <div class="downArrow">
+        ↓
+    </div>
+
+
+    <!-- MORE MESSAGE -->
+
+    <div class="moreLove">
+
+        There's even more, my love... 💗
+
+    </div>
+
+
+    <!-- NEXT PAGE -->
+
+    <button
+        class="nextPageBtn"
+        id="nextPageBtn">
+
+        Click here, my love 💗
+
+    </button>
+
+
+</section>
+
+
+<!-- =====================================================
+     FULLSCREEN IMAGE VIEWER
+===================================================== -->
+
+<div
+    id="imageViewer"
+    aria-hidden="true">
+
+    <button
+        id="closeViewer"
+        aria-label="Close">
+
+        ✕
+
+    </button>
+
+
+    <button
+        id="previousImage"
+        aria-label="Previous image">
+
+        ‹
+
+    </button>
+
+
+    <img
+        id="viewerImage"
+        src=""
+        alt="Memory">
+
+
+    <button
+        id="nextImage"
+        aria-label="Next image">
+
+        ›
+
+    </button>
+
+</div>
+
+
+
+<script>
+
+/* =====================================================
+   WELCOME TYPING
+===================================================== */
+
+const welcomeTitle =
+    document.getElementById("welcomeTitle");
+
+const welcomeText =
+    "Hey, Fatima...";
+
+let letterIndex = 0;
+
+function typeWelcome(){
+
+    if(letterIndex < welcomeText.length){
+
+        welcomeTitle.textContent +=
+            welcomeText.charAt(letterIndex);
+
+        letterIndex++;
+
+        setTimeout(typeWelcome,100);
+
+    }
+
+}
+
+typeWelcome();
+
+
+/* =====================================================
+   GET ELEMENTS
+===================================================== */
+
+const welcomeScreen =
+    document.getElementById("welcomeScreen");
+
+const apologyPage =
+    document.getElementById("apologyPage");
+
+const questionPage =
+    document.getElementById("questionPage");
+
+const questionOpenBtn =
+    document.getElementById("questionOpenBtn");
+
+const albumPage =
+    document.getElementById("albumPage");
+
+const yesBtn =
+    document.getElementById("yesBtn");
+
+const noBtn =
+    document.getElementById("noBtn");
+
+const funnyMessage =
+    document.getElementById("funnyMessage");
+
+const badMessage =
+    document.getElementById("badMessage");
+
+const questionButtons =
+    document.querySelector(".questionButtons");
+
+
+/* =====================================================
+   WELCOME → APOLOGY
+===================================================== */
+
+setTimeout(() => {
+
+    welcomeScreen.classList.add("hide");
+
+    setTimeout(() => {
+
+        welcomeScreen.style.display = "none";
+
+        apologyPage.classList.add("show");
+
+    },1000);
+
+},4500);
+
+
+/* =====================================================
+   APOLOGY → QUESTION
+===================================================== */
+
+questionOpenBtn.addEventListener(
+    "click",
+    () => {
+
+        apologyPage.classList.remove("show");
+
+        apologyPage.style.display = "none";
+
+        questionPage.classList.add("show");
+
+        window.scrollTo({
+            top:0,
+            behavior:"smooth"
+        });
+
+    }
+);
+
+
+/* =====================================================
+   NO BUTTON
+===================================================== */
+
+let noClicks = 0;
+
+let movingMode = false;
+
+let textIndex = 0;
+
+let plijCount = 0;
+
+
+const noTexts = [
+
+    "acha?",
+
+    "Ohhh esa hy kya",
+
+    "Ganda",
+
+    "masti kr ri hain",
+
+    "mera baby",
+
+    "Gandaaa yes kryn",
+
+    "yes kryn na",
+
+    "plij"
+
+];
+
+
+/* =====================================================
+   NO CLICK
+===================================================== */
+
+noBtn.addEventListener(
+    "click",
+    function(){
+
+        if(noClicks === 0){
+
+            noClicks++;
+
+            funnyMessage.classList.add("show");
+
+            setTimeout(() => {
+
+                funnyMessage.classList.remove("show");
+
+            },2500);
+
+            return;
+        }
+
+
+        if(noClicks === 1){
+
+            noClicks++;
+
+            badMessage.classList.add("show");
+
+            setTimeout(() => {
+
+                badMessage.classList.remove("show");
+
+                startMovingMode();
+
+            },3000);
+
+            return;
+        }
+
+
+        if(noClicks >= 2){
+
+            moveNoButton();
+
+        }
+
+    }
+);
+
+
+/* =====================================================
+   START MOVING MODE
+===================================================== */
+
+function startMovingMode(){
+
+    movingMode = true;
+
+    noBtn.classList.add("moving");
+
+    noBtn.style.left = "50%";
+    noBtn.style.top = "50%";
+
+    setTimeout(() => {
+
+        moveNoButton();
+
+    },150);
+
+}
+
+
+/* =====================================================
+   MOVE NO BUTTON
+===================================================== */
+
+function moveNoButton(){
+
+    if(!movingMode){
+        return;
+    }
+
+
+    const area =
+        questionButtons.getBoundingClientRect();
+
+    const button =
+        noBtn.getBoundingClientRect();
+
+
+    const padding = 10;
+
+
+    const minX = padding;
+
+    const maxX =
+        area.width -
+        button.width -
+        padding;
+
+    const minY = padding;
+
+    const maxY =
+        area.height -
+        button.height -
+        padding;
+
+
+    if(maxX <= minX || maxY <= minY){
+        return;
+    }
+
+
+    const currentLeft =
+        parseFloat(noBtn.dataset.x) ||
+        area.width / 2;
+
+    const currentTop =
+        parseFloat(noBtn.dataset.y) ||
+        area.height / 2;
+
+
+    let newX;
+    let newY;
+
+    let attempts = 0;
+
+
+    do{
+
+        newX =
+            Math.random() *
+            (maxX - minX) +
+            minX;
+
+        newY =
+            Math.random() *
+            (maxY - minY) +
+            minY;
+
+        attempts++;
+
+    }
+
+    while(
+
+        Math.hypot(
+            newX - currentLeft,
+            newY - currentTop
+        ) < 90
+
+        &&
+
+        attempts < 20
+
+    );
+
+
+    noBtn.dataset.x = newX;
+    noBtn.dataset.y = newY;
+
+
+    noBtn.style.left =
+        newX + "px";
+
+    noBtn.style.top =
+        newY + "px";
+
+
+    changeNoText();
+
+}
+
+
+/* =====================================================
+   CHANGE NO TEXT
+===================================================== */
+
+function changeNoText(){
+
+    if(textIndex < noTexts.length){
+
+        noBtn.textContent =
+            noTexts[textIndex];
+
+        textIndex++;
+
+        return;
+    }
+
+
+    plijCount++;
+
+    noBtn.textContent =
+        "pli" +
+        "j".repeat(plijCount + 1);
+
+}
+
+
+/* =====================================================
+   FAST POINTER DETECTION
+===================================================== */
+
+let lastMoveTime = 0;
+
+const escapeDistance = 120;
+
+const escapeCooldown = 60;
+
+
+document.addEventListener(
+    "pointermove",
+    function(event){
+
+        if(!movingMode){
+            return;
+        }
+
+
+        const now =
+            performance.now();
+
+
+        if(
+            now - lastMoveTime <
+            escapeCooldown
+        ){
+            return;
+        }
+
+
+        const rect =
+            noBtn.getBoundingClientRect();
+
+
+        const centerX =
+            rect.left +
+            rect.width / 2;
+
+        const centerY =
+            rect.top +
+            rect.height / 2;
+
+
+        const distance =
+            Math.hypot(
+                event.clientX - centerX,
+                event.clientY - centerY
+            );
+
+
+        if(distance < escapeDistance){
+
+            lastMoveTime = now;
+
+            moveNoButton();
+
+        }
+
+    }
+);
+
+
+/* =====================================================
+   MOBILE TOUCH
+===================================================== */
+
+noBtn.addEventListener(
+    "touchstart",
+    function(event){
+
+        if(!movingMode){
+            return;
+        }
+
+        event.preventDefault();
+
+        moveNoButton();
+
+    },
+    {
+        passive:false
+    }
+);
+
+
+/* =====================================================
+   YES BUTTON
+===================================================== */
+
+yesBtn.addEventListener(
+    "click",
+    function(){
+
+        movingMode = false;
+
+        questionPage.classList.remove("show");
+
+        questionPage.style.display = "none";
+
+        albumPage.classList.add("show");
+
+        window.scrollTo({
+            top:0,
+            behavior:"smooth"
+        });
+
+
+        const photos =
+            document.querySelectorAll(".photo");
+
+
+        photos.forEach(
+            (photo,index) => {
+
+                setTimeout(
+                    () => {
+
+                        photo.classList.add("visible");
+
+                    },
+                    index * 100
+                );
+
+            }
+        );
+
+    }
+);
+
+
+/* =====================================================
+   PHOTO VIEWER
+===================================================== */
+
+const photoElements =
+    Array.from(
+        document.querySelectorAll(".photo img")
+    );
+
+
+const imageViewer =
+    document.getElementById("imageViewer");
+
+const viewerImage =
+    document.getElementById("viewerImage");
+
+const closeViewer =
+    document.getElementById("closeViewer");
+
+const previousImage =
+    document.getElementById("previousImage");
+
+const nextImage =
+    document.getElementById("nextImage");
+
+
+let currentImageIndex = 0;
+
+
+/* =====================================================
+   OPEN IMAGE
+===================================================== */
+
+function openImage(index){
+
+    if(index < 0){
+        index = photoElements.length - 1;
+    }
+
+    if(index >= photoElements.length){
+        index = 0;
+    }
+
+
+    currentImageIndex = index;
+
+
+    viewerImage.src =
+        photoElements[index].src;
+
+
+    viewerImage.alt =
+        photoElements[index].alt;
+
+
+    imageViewer.classList.add("show");
+
+    imageViewer.setAttribute(
+        "aria-hidden",
+        "false"
+    );
+
+
+    document.body.style.overflow =
+        "hidden";
+
+}
+
+
+/* =====================================================
+   CLOSE IMAGE
+===================================================== */
+
+function closeImage(){
+
+    imageViewer.classList.remove("show");
+
+    imageViewer.setAttribute(
+        "aria-hidden",
+        "true"
+    );
+
+
+    document.body.style.overflow = "";
+
+}
+
+
+/* =====================================================
+   CLICK PHOTOS
+===================================================== */
+
+photoElements.forEach(
+    (photo,index) => {
+
+        photo.addEventListener(
+            "click",
+            () => {
+
+                openImage(index);
+
+            }
+        );
+
+    }
+);
+
+
+/* =====================================================
+   PREVIOUS
+===================================================== */
+
+previousImage.addEventListener(
+    "click",
+    function(event){
+
+        event.stopPropagation();
+
+        openImage(
+            currentImageIndex - 1
+        );
+
+    }
+);
+
+
+/* =====================================================
+   NEXT
+===================================================== */
+
+nextImage.addEventListener(
+    "click",
+    function(event){
+
+        event.stopPropagation();
+
+        openImage(
+            currentImageIndex + 1
+        );
+
+    }
+);
+
+
+/* =====================================================
+   CLOSE BUTTON
+===================================================== */
+
+closeViewer.addEventListener(
+    "click",
+    function(event){
+
+        event.stopPropagation();
+
+        closeImage();
+
+    }
+);
+
+
+/* =====================================================
+   CLICK BACKGROUND TO CLOSE
+===================================================== */
+
+imageViewer.addEventListener(
+    "click",
+    function(event){
+
+        if(event.target === imageViewer){
+
+            closeImage();
+
+        }
+
+    }
+);
+
+
+/* =====================================================
+   KEYBOARD CONTROLS
+===================================================== */
+
+document.addEventListener(
+    "keydown",
+    function(event){
+
+        if(!imageViewer.classList.contains("show")){
+            return;
+        }
+
+
+        if(event.key === "Escape"){
+
+            closeImage();
+
+        }
+
+
+        if(event.key === "ArrowLeft"){
+
+            openImage(
+                currentImageIndex - 1
+            );
+
+        }
+
+
+        if(event.key === "ArrowRight"){
+
+            openImage(
+                currentImageIndex + 1
+            );
+
+        }
+
+    }
+);
+
+
+/* =====================================================
+   TOUCH SWIPE
+===================================================== */
+
+let touchStartX = 0;
+
+let touchEndX = 0;
+
+
+imageViewer.addEventListener(
+    "touchstart",
+    function(event){
+
+        touchStartX =
+            event.changedTouches[0].screenX;
+
+    },
+    {
+        passive:true
+    }
+);
+
+
+imageViewer.addEventListener(
+    "touchend",
+    function(event){
+
+        touchEndX =
+            event.changedTouches[0].screenX;
+
+
+        const difference =
+            touchEndX - touchStartX;
+
+
+        if(Math.abs(difference) < 50){
+            return;
+        }
+
+
+        if(difference > 0){
+
+            openImage(
+                currentImageIndex - 1
+            );
+
+        }else{
+
+            openImage(
+                currentImageIndex + 1
+            );
+
+        }
+
+    },
+    {
+        passive:true
+    }
+);
+
+
+/* =====================================================
+   OPEN INDEX 2
+===================================================== */
+
+const nextPageBtn =
+    document.getElementById("nextPageBtn");
+
+
+nextPageBtn.addEventListener(
+    "click",
+    function(){
+
+        window.location.href =
+            "index2.html";
+
+    }
+);
+
+</script>
+
+
+</body>
+
+</html>

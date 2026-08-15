@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Our Little Library 💗</title>
+
+<link rel="preconnect"
+      href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin>
+
+<link
+href="https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+rel="stylesheet">
+
+
+<style>
+
+/* =====================================================
+   RESET
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* =====================================================
+   BODY
+===================================================== */
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    font-family:
+        "Fuzzy Bubbles",
+        cursive;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #ffe9f2 0%,
+            #f9c9dc 45%,
+            #f2a9c6 100%
+        );
+
+    color:#54263b;
+}
+
+
+/* =====================================================
+   FLOATING HEARTS
+===================================================== */
+
+.heart{
+
+    position:fixed;
+
+    bottom:-30px;
+
+    pointer-events:none;
+
+    z-index:0;
+
+    opacity:0;
+
+    animation:
+        floatHeart linear forwards;
+}
+
+
+@keyframes floatHeart{
+
+    0%{
+
+        transform:
+            translateY(0)
+            rotate(0deg)
+            scale(.7);
+
+        opacity:0;
+    }
+
+    15%{
+        opacity:.7;
+    }
+
+    80%{
+        opacity:.5;
+    }
+
+    100%{
+
+        transform:
+            translateY(-110vh)
+            rotate(360deg)
+            scale(1.2);
+
+        opacity:0;
+    }
+
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.header{
+
+    position:relative;
+
+    z-index:2;
+
+    text-align:center;
+
+    padding:
+        90px 20px 55px;
+}
+
+
+.small-title{
+
+    font-size:16px;
+
+    letter-spacing:3px;
+
+    color:#a33c66;
+
+    margin-bottom:18px;
+}
+
+
+.title{
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size:
+        clamp(45px,8vw,85px);
+
+    line-height:1.1;
+
+    color:#8e244e;
+
+    margin-bottom:18px;
+
+    text-shadow:
+        0 5px 20px
+        rgba(120,30,65,.15);
+}
+
+
+.subtitle{
+
+    max-width:650px;
+
+    margin:auto;
+
+    font-size:
+        clamp(15px,2.5vw,19px);
+
+    line-height:1.8;
+
+    color:#71334e;
+}
+
+
+/* =====================================================
+   LIBRARY
+===================================================== */
+
+.library{
+
+    position:relative;
+
+    z-index:2;
+
+    width:min(1100px,92%);
+
+    margin:auto;
+
+    padding-bottom:80px;
+}
+
+
+/* =====================================================
+   BOOK GRID
+===================================================== */
+
+.books{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap:35px;
+
+    align-items:start;
+}
+
+
+/* =====================================================
+   BOOK
+===================================================== */
+
+.book-link{
+
+    text-decoration:none;
+
+    color:inherit;
+
+    display:block;
+
+    transition:
+        transform .35s ease;
+}
+
+
+.book-link:hover{
+
+    transform:
+        translateY(-12px);
+}
+
+
+/* =====================================================
+   BOOK COVER
+===================================================== */
+
+.book-cover{
+
+    position:relative;
+
+    width:100%;
+
+    aspect-ratio:
+        3 / 4;
+
+    border-radius:
+        5px 12px 12px 5px;
+
+    overflow:hidden;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:25px;
+
+    box-shadow:
+
+        8px 12px 25px
+        rgba(100,35,60,.22),
+
+        inset 6px 0 0
+        rgba(255,255,255,.18);
+
+    transition:
+        box-shadow .35s ease,
+        transform .35s ease;
+}
+
+
+.book-link:hover .book-cover{
+
+    box-shadow:
+
+        12px 20px 35px
+        rgba(100,35,60,.30);
+}
+
+
+/* =====================================================
+   DIFFERENT BOOK COVERS
+===================================================== */
+
+.book-one{
+
+    background:
+        linear-gradient(
+            145deg,
+            #f5b3ca,
+            #b83e6b
+        );
+}
+
+
+.book-two{
+
+    background:
+        linear-gradient(
+            145deg,
+            #e8c4d7,
+            #8e5272
+        );
+}
+
+
+.book-three{
+
+    background:
+        linear-gradient(
+            145deg,
+            #ffd2df,
+            #d66b91
+        );
+}
+
+
+.book-four{
+
+    background:
+        linear-gradient(
+            145deg,
+            #e8b7c9,
+            #9d4267
+        );
+}
+
+
+/* =====================================================
+   BOOK DECORATION
+===================================================== */
+
+.book-cover::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:12px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.45);
+
+    border-radius:4px 9px 9px 4px;
+
+    pointer-events:none;
+}
+
+
+.book-icon{
+
+    font-size:45px;
+
+    margin-bottom:20px;
+
+    filter:
+        drop-shadow(
+            0 4px 8px
+            rgba(0,0,0,.12)
+        );
+}
+
+
+.book-number{
+
+    font-size:13px;
+
+    letter-spacing:3px;
+
+    color:
+        rgba(255,255,255,.85);
+
+    margin-bottom:15px;
+}
+
+
+.book-title{
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size:
+        clamp(22px,3vw,30px);
+
+    line-height:1.25;
+
+    color:white;
+
+    text-shadow:
+        0 3px 8px
+        rgba(0,0,0,.15);
+}
+
+
+.book-author{
+
+    position:absolute;
+
+    bottom:28px;
+
+    left:20px;
+
+    right:20px;
+
+    font-size:13px;
+
+    color:
+        rgba(255,255,255,.85);
+}
+
+
+/* =====================================================
+   DESCRIPTION
+===================================================== */
+
+.book-description{
+
+    text-align:center;
+
+    margin-top:15px;
+
+    font-size:14px;
+
+    line-height:1.6;
+
+    color:#71334e;
+}
+
+
+/* =====================================================
+   BOTTOM
+===================================================== */
+
+.bottom{
+
+    position:relative;
+
+    z-index:2;
+
+    text-align:center;
+
+    padding:
+        0 20px 80px;
+}
+
+
+.bottom-text{
+
+    font-size:17px;
+
+    line-height:1.8;
+
+    color:#8d3659;
+
+    margin-bottom:25px;
+}
+
+
+.back-button{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    padding:
+        14px 28px;
+
+    border-radius:40px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #c34d79,
+            #982957
+        );
+
+    color:white;
+
+    font-size:15px;
+
+    box-shadow:
+        0 10px 25px
+        rgba(130,35,75,.22);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+
+.back-button:hover{
+
+    transform:
+        translateY(-4px);
+
+    box-shadow:
+        0 15px 30px
+        rgba(130,35,75,.30);
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media(max-width:850px){
+
+    .books{
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+        gap:30px;
+    }
+
+}
+
+
+/* =====================================================
+   PHONE
+===================================================== */
+
+@media(max-width:550px){
+
+    .header{
+
+        padding:
+            65px 20px 40px;
+    }
+
+
+    .books{
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+        gap:18px;
+    }
+
+
+    .book-cover{
+
+        padding:15px;
+    }
+
+
+    .book-icon{
+
+        font-size:32px;
+
+        margin-bottom:12px;
+    }
+
+
+    .book-number{
+
+        font-size:10px;
+
+        margin-bottom:10px;
+    }
+
+
+    .book-title{
+
+        font-size:20px;
+    }
+
+
+    .book-author{
+
+        bottom:18px;
+
+        font-size:10px;
+    }
+
+
+    .book-description{
+
+        font-size:12px;
+    }
+
+}
+
+
+/* =====================================================
+   VERY SMALL PHONES
+===================================================== */
+
+@media(max-width:360px){
+
+    .books{
+
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .book-cover{
+
+        width:70%;
+
+        margin:auto;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     FLOATING HEARTS
+===================================================== -->
+
+<div id="hearts"></div>
+
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="header">
+
+    <div class="small-title">
+        A little collection of stories
+    </div>
+
+    <h1 class="title">
+        Our Little Library
+    </h1>
+
+    <p class="subtitle">
+
+        Every story has a beginning,
+        every chapter has a memory,
+        and some stories are worth keeping forever. 💗
+
+    </p>
+
+</header>
+
+
+
+<!-- =====================================================
+     BOOK LIBRARY
+===================================================== -->
+
+<main class="library">
+
+    <div class="books">
+
+
+        <!-- =================================================
+             NOVEL 1
+        ================================================== -->
+
+        <a href="novel1.html"
+           class="book-link">
+
+            <div class="book-cover book-one">
+
+               
+
+                <div class="book-title">
+                    Haye Aizal
+                </div>
+
+              
+
+            </div>
+
+          
+
+        </a>
+
+
+
+        <!-- =================================================
+             NOVEL 2
+        ================================================== -->
+
+        <a href="novel2.html"
+           class="book-link">
+
+            <div class="book-cover book-two">
+
+              
+
+                <div class="book-title">
+                    The University
+                </div>
+
+                <div class="book-author">
+                    Uploading Soon...
+                </div>
+
+            </div>
+
+          
+
+        </a>
+
+
+
+        <!-- =================================================
+             NOVEL 3
+        ================================================== -->
+
+        <a href="novel3.html"
+           class="book-link">
+
+            <div class="book-cover book-three">
+
+               
+
+                <div class="book-title">
+                    Rafelia and Ozgar
+                </div>
+
+                <div class="book-author">
+                   Uploading Soon...
+                </div>
+
+            </div>
+
+            
+
+        </a>
+
+
+
+        <!-- =================================================
+             NOVEL 4
+        ================================================== -->
+
+        <a href="novel4.html"
+           class="book-link">
+
+            <div class="book-cover book-four">
+
+              
+
+                <div class="book-title">
+                    Friends to Lovers 
+                </div>
+
+                <div class="book-author">
+                    Uploading Soon...
+                </div>
+
+            </div>
+
+           
+
+        </a>
+
+<a href="novel5.html"
+           class="book-link">
+
+            <div class="book-cover book-four">
+
+              
+
+                <div class="book-title">
+                    Princess and the Jungle 
+                </div>
+
+                <div class="book-author">
+                    Uploading Soon...
+                </div>
+
+            </div>
+
+           
+
+        </a>
+        <a href="novel6.html"
+           class="book-link">
+
+            <div class="book-cover book-four">
+
+              
+
+                <div class="book-title">
+                    Lovers to In-Laws 
+                </div>
+
+                <div class="book-author">
+                    Uploading Soon...
+                </div>
+
+            </div>
+
+           
+
+        </a>
+    </div>
+
+</main>
+
+
+
+<!-- =====================================================
+     BOTTOM
+===================================================== -->
+
+<section class="bottom">
+
+    <p class="bottom-text">
+
+        There are still so many pages left to write... 💗
+
+    </p>
+
+
+    <a href="index2.html"
+       class="back-button">
+
+        ← Back to the memories
+
+    </a>
+
+</section>
+
+
+
+<script>
+
+/* =====================================================
+   FLOATING HEARTS
+===================================================== */
+
+function createHeart(){
+
+    const heart =
+        document.createElement("div");
+
+    heart.className = "heart";
+
+    heart.innerHTML =
+        Math.random() > .5
+        ? "♡"
+        : "♥";
+
+    heart.style.left =
+        Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        (12 + Math.random() * 18) + "px";
+
+    heart.style.animationDuration =
+        (7 + Math.random() * 6) + "s";
+
+    document
+        .getElementById("hearts")
+        .appendChild(heart);
+
+
+    setTimeout(() => {
+
+        heart.remove();
+
+    },13000);
+
+}
+
+
+setInterval(createHeart,900);
+
+</script>
+
+
+</body>
+
+</html>

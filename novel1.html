@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Our Beginning 💗</title>
+
+<link rel="preconnect"
+      href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin>
+
+<link
+href="https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+rel="stylesheet">
+
+
+<style>
+
+/* =====================================================
+   RESET
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+html{
+    scroll-behavior:smooth;
+}
+
+
+body{
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #ffe9f2,
+            #f7c6d9 50%,
+            #f0a8c4
+        );
+
+    color:#4f2939;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.header{
+
+    min-height:75vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:50px 20px;
+}
+
+
+.chapter{
+
+    font-family:
+        "Fuzzy Bubbles",
+        cursive;
+
+    color:#aa3c68;
+
+    letter-spacing:4px;
+
+    font-size:14px;
+
+    margin-bottom:20px;
+}
+
+
+.title{
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size:
+        clamp(48px,9vw,90px);
+
+    line-height:1.05;
+
+    color:#8e244e;
+
+    margin-bottom:20px;
+}
+
+
+.subtitle{
+
+    font-family:
+        "Fuzzy Bubbles",
+        cursive;
+
+    font-size:
+        clamp(15px,3vw,20px);
+
+    color:#71334e;
+
+    max-width:650px;
+
+    line-height:1.8;
+}
+
+
+/* =====================================================
+   BOOK
+===================================================== */
+
+.book{
+
+    width:min(900px,92%);
+
+    margin:
+        0 auto 80px;
+
+    padding:
+        clamp(40px,7vw,80px)
+        clamp(25px,8vw,85px);
+
+    background:
+        rgba(255,250,252,.95);
+
+    border-radius:8px;
+
+    box-shadow:
+        0 25px 70px
+        rgba(100,30,60,.18);
+
+    position:relative;
+}
+
+
+/* =====================================================
+   NOVEL TEXT
+===================================================== */
+
+.novel-text{
+
+    /*
+       THIS IS WHAT PRESERVES
+       SPACES + LINE BREAKS
+    */
+
+    white-space:pre-wrap;
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size:
+        clamp(17px,2.2vw,21px);
+
+    line-height:2;
+
+    color:#4c2938;
+
+    word-wrap:break-word;
+}
+
+
+/* =====================================================
+   FIRST LETTER
+===================================================== */
+
+.novel-text::first-letter{
+
+    font-size:3.8em;
+
+    font-weight:700;
+
+    float:left;
+
+    line-height:.8;
+
+    padding-right:8px;
+
+    padding-top:8px;
+
+    color:#a72d5b;
+}
+
+
+/* =====================================================
+   END
+===================================================== */
+
+.end{
+
+    text-align:center;
+
+    margin-top:60px;
+
+    font-family:
+        "Fuzzy Bubbles",
+        cursive;
+
+    color:#9e315e;
+
+    line-height:1.8;
+}
+
+
+.end-heart{
+
+    display:block;
+
+    font-size:32px;
+
+    margin-bottom:12px;
+}
+
+
+/* =====================================================
+   BUTTON
+===================================================== */
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    padding-bottom:70px;
+}
+
+
+.button{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    padding:
+        14px 26px;
+
+    border-radius:40px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #c34d79,
+            #982957
+        );
+
+    color:white;
+
+    font-family:
+        "Fuzzy Bubbles",
+        cursive;
+
+    font-size:14px;
+
+    box-shadow:
+        0 10px 25px
+        rgba(130,35,75,.22);
+
+    transition:
+        transform .25s ease;
+}
+
+
+.button:hover{
+
+    transform:
+        translateY(-4px);
+}
+
+
+@media(max-width:600px){
+
+    .header{
+
+        min-height:65vh;
+    }
+
+
+    .book{
+
+        padding:
+            40px 25px;
+    }
+
+
+    .novel-text{
+
+        font-size:17px;
+
+        line-height:1.9;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     INTRO
+===================================================== -->
+
+<header class="header">
+
+    <div class="chapter">
+        CHAPTER I
+    </div>
+
+    <h1 class="title">
+        Haye Aizal
+    </h1>
+
+    
+
+</header>
+
+
+
+<!-- =====================================================
+     NOVEL
+===================================================== -->
+
+<main class="book">
+
+    <div class="novel-text">
+
+Ek shehr tha usmy ek larki rehti thi, wahan wo khati thi piti thi khelti thi bht mazy krti thi bilkul ek azad parindy ki tarah, kisi ki nai sunti thi siway usk ek dada k, bilkul azad ghumti thi sab ussy bht pyarkrty thy uska bap Badshah tha lekin bara berehm or zalim, lekin apni byti k liye bht narm dil tha, uski sabsy bari kamzori uski byti thi Usny apny mehel k gird har taraf guards rakhy hoty thy k kahin koi meri byti na le jay Uski byti b ussy bht pyar krti thi bht sara lekin bht sari nafrat bhi krti thi usk zulm ki wajah se, or har wakt naraz rehny ki koshesh bhi krti thi.
+
+<hr>
+Ek din ek admi badshah se puchta Badshah salamat apki byti apsy Sunday k din naraz ku nai hoti, to wo kehta hy k meri byti nadaan hy bht, masuum hy, usy lagta hy k Jese baki har chiz ki Sunday k din chuti hoti hy to narazgi ki bhi chuti honi chahiye To wo Sunday k din ussy naraz nai hoti thi.
+
+<hr>
+Phir ek din uski 20th salgirah par Badshah ne bary hi dhuumdhaam se celebrate krny k hukum jari kiye, Tyariyan huin bht Har taraf Roshni Puuuury shehr ko dawat thi Ek waseeh kataar me pakwaan pakay gae 1000 bakriyan zibha ki gain Bht bary bary log ay us Bday party me Lekin wo jo Cake tha na Badshah ki byti ki Bday thi lekin Wo cake ek chota sa baker tha jwan ussy tyar krwaya, lekin ku? Ku k uska Cake pury shehr me sabsy behtareen hota tha lekin koi nai leta tha, ussy cake banwaya, bht bara cake, inta bara k 10 tables py us cake ko rakha gya, akhir pury shehr ko khilana tha.
+
+<hr>
+Hairangi ki bat ye k us shahi khany par baker ko bhi dawat di gai, wo jab us takreeb e shamil hua to sab ussy duur bhagy or kehny lagy k hato hato ye yahan par ku aya. Logo ki batyn sun kr wo ek kony me a kr akela beth gya, Badshah ne juun hi dekha k baker aya hua hy Usny apny wazeer se kaha k jao usko mere Darbaar k sabsy samny wali table par bethao Wazeer gya usy utha kr laya bethaya samny, 12 bajy party shuru hui, bht sary patakhy or bht shorshraba Badshah ki byti us din naraz thi us baker ki waja se K ji us baker ko samny ku bethaya Baker usy bhi nahin tha psnd, Kaha na uska bap bht Zalim tha, Party khtm hui jab Like khana kha lia sabny Badshah ne ailaan jari kia k abi ek Takreer baki……
+
+<hr>
+To ji sab bethy wapis jaghon par sukuun se, Badshah ne takreer shuru k or us takreer me ek bht hi zalmana fysla kia. Uski byti k gumaan me bhi na tha k ye hoga. Usny byti ki shadi us baker se fix kr di, sab hairan, tamam mehmano k munh khuly k khuly reh gae. Byti ki ankhen phati ki phati reh gain. Gussy or narazgi ki aag me jal uthi wo. Usny zindagi me pehli bar “baba” ki bajay “Badshah salamat” ka lafz istemal kiya or kaha k “ye ap mere sath kya kr rahy hain?” Badshah ko zra rehm na aya balk or zada gussa ho gya or takreer hi me kaha K me pehly byti ki shadi ajsy kuch din bad krna chah ra tha magar ku k meri byti ne meri shaan me gustakhi ki Me aj hi iska rishta pakka kr k nikah kr k usko rukhsat krunga Lo ji charh gai suulhi par byti apny hi dushman k nikah me, phir Badshah ne dobara hukum jaari kia, k ji shadi ki tyariyan ki jayn or tamam mehmano ko ghar rukhsat kr k kaha k subha 12 bajy nikkah or rukhsati hogi.
+
+<hr>
+Agla din aya byti rat bhar so na saki, jissy wo nafrat krti thi sabsy zada usi se uski shadi usk bap ne the kr di.
+Baker ek nihayat pur skuun or nazuk shakhs tha, jo batyn logo ne phyla rakhi thin, wo sab jhuut thin magar shehr se duuri ki waja se wo kabi khudko sabit na kr saka k jis tra log manty hain wo us tarah ka nahin hy.
+
+<hr>
+Subha hui, nikkah k bad jab rukhsti ka wakt aya to byti ne mayuus nazro se dekh kr kaha k “puri zindagi ye din dikhany k liye ayashi krwai thi to kabhi mat krwaty” ankho me ansu liye byti tangy me charh gai. Baker jab usko le kr ghar phncha to sham ho chuki thi ku k baker ka ghar shehr se bht fasly par tha. Phir ghar any k bad wo sara scene room me bethna etc etc. Byti dar se sehmi hui kamry me bethi Ku k sab ussy nafrat krty thy to sab logo ne afwahyn phylai thin k ye baker esa ye baker wesa etc etc To byti dari hui bethi K abi ye kamry me ayga, maryga or mere sath kuch kryga, kaafi wakt guzar gya wo nai aya, kaafi intezar k bad byti bethy bethy chunky thak chuki thi to usko wahin par hi neend aa gai, Bed par phuulo k sath badshah ka ek phuul gehri neend me chala gya.
+
+<hr>
+Neend aty hi baker kamry me dakhil hua mano jese nazar rakhy hue tha. Dakhil hoty hi Dulhan py nazr parhi to usny dekha k uski biwi gehri neend so rahi hy. Takreeban 2 ghanta bad Aizal ki ankh khuli (Badshah ki byti ka naam aizal tha),, wo dar k mary uth kr jhatky se bethi k yeh kya hua or sochny lagi k me kab soi or isny mere sath kya kya kiya hoga, usny ghabraty hue apny hath pyr bazu dekhy or jab sahi salamat paya khudko to kuhc jaan me jaan ai. 
+
+<hr>
+Jab usny nazryn ghumai kamry me to ek kony me uski nazar pari jab to Baker simat kr seeny se takiya laga kr yun sukuun se chain ki neend so ra, byti ne such ka sans liya k chalo shukr hy k kuch kiya nai isny. Ja kr baker k pas bethi ek dia le kr Usk pas phnchi jab to Uski pyro ki awaz sun kr ankh khul gai baker ki Baker utha ghabraya hua puchta "Shehzadi saheba meri sanso ki awaz se agr apki neend kharab hui to ham apsy maafi mangty hain hamy maaf kr dijiye" byti hairan k yeh kya keh raha, baker itna keh kr bahir ki taraf jany laga aizal ne kaha k ruko kahan ja rahy ho Kaha k ji ap so jayn sukuun se me apki neend kharab nai krna chahta, byti ne kaha Nai hui meri neend kharab me to is dar se uthi k kahin apny kuch kr na dia ho hamary sath ku k hamny to logo se bht kuch suna apk baary me.
+
+<hr>
+Phir Baker kehta Shehzadi saheba... Itna hi kaha k byti kehti me shehzadi nai hun biwi hun ab apki mujy mere naam se pukaro, Aizal naam hy mera Usny yun sar jhuka kr kaha "Jo hukum apka ainda kotahi nahin hogi". Byti ne kaha me soi hui thi to apny mujy jagaya ku nai. Usny pucha kya kehna chah rahi hain ap to byti kehny lagi dark r k yeni k wo sab…..? baker ne kaha Nai Aizal mujy maluum hy ap is rishty se mutmain nahin hain to jab tak ap Dil se raazi na ho jayn ham apko dekhna duur ki bat chuuna b kufr smjty hain. Byti ne ek sukh ki sans li Or kaha acha chalyn theek hy ap, ap bed par so jayn me Sofa par so jaungi. Baker ne kaha “Aizal meri adat hy sofa par sony ki me sofa par hi so jaunga ye bed apka hy Or ham is bed par nahin ayngy jab tak ap Dil se raazi na ho jayngi” Byti ne uski trf ashk bhari ankhon se dekha Phir sar jhuka kr bed ki taraf murhi. Or dusri taraf munh kr k ankhen band kr li. Or baker sofa par so gya.
+
+<hr>
+Subha jab hui byti ki ankh khuli usny nazryn ghumai or dekha to baker kamry me mojuud nai tha, aizal uthi usny pury kamry me dekha baker kahin bhi na tha, pura ghar ghumny k bad kitchen ki khirhki se sans eny k liye munh bahir nikala to dekha baker ek podhy par se strawberries utaar raha tha, byti ahista se bahir gai or ussy pucha k ye kya kr rahy hain ap. Baker ne phir se maafi mangi k mere strawberries torhny ki awaz se apki neend kharab hui agr to hamy maaf kr dijiye, byti ko uska ye andaz pasand na aya.
+
+<hr>
+Usny bas sar hilaya or kaha ye kisk liye torh rahy hain ap Usny kaha ham apk liye Nashta bana rahy thy logo se suna tha apko Strawberries bht pasand to isliye socha nashty k sath apko strawberries bhi pysh krunga Usny pucha byti ne k apko nashta banana bhi ata Usny pucha byti ne k apko nashta banana bhi ata Baker has k kehta Aizal  Me ek naai hun to mujy ku nai ayga khana banana  Aizal ne muskurah kr kaha k han me bhuul gai thi Chalyn ap banayn me andar intezar kr rahi  itna keh kr andar chali gai 15 min's bad Baker esi chizyn utha kr laya jo aj tak Badshah bhi na khila saka tha usy Usny Nashta kia ek taweel arsy k bad naya zayka tha to bht sara khaya Baker kehta ab is sab k akhir me agr ek strawberry khayngi ap to mza dobala ho jayga Usk israar krny par byti ne khaya to uska dil baagh baagh ho gya or usk hatho ki masti me jhuum uthi.
+
+<hr>
+Phir ahista ahista din guzarty gae sab kuch isis trah chalta rha Phir ahista ahista byti ko yakeen hony laga k han jo mene suna tha wo sab jhuut tha.
+
+<hr>
+Phir ek din mehel se khabar ai k aizal k dada wafaat paa gae hain Aizal sunti sirf Dada ki thi pyar bhi sirf usi se krti thi sabsy zada Aizal behosh ho gai ye sunty hi Baker ka rang pheeka parh gya Ku k wo utha bhi nahin sakta tha usko ijazat nahin thi apni biwi ko hath lagany ki Usny ek bari si chadar li Us chadar me khudko lapyta taky baker ki body ka koi hissa Aizal ko na lagy Usy uthaya taangy me lyta kr mehel ki taraf chal para Wahan phnchy to udr pehly se matam ka aalam tha Sath aizal behosh To byti ko tabeeb k hawaly kia Baker Dada k janazy me shamil hua Janaza parh kr Aizal k bed k paas betha raha, aizal 3 din k liye na uthi or jab tak wo na uthi, ghuffran bhi na soya 3 din k liye (baker ka naam), bas usk sarany para rah ana kuch khaya na zada pia.
+
+<hr>
+Aizal jab uthi To baker usk bagal me sar jhuka kr ro raha tha Aizal ne thori si awaz ki Baker khushi se ro para cheekh kr Aizal ka hath thamna chahta tha lekin ijazat na thi Chadar ko pakar lia zor se jahan Aizal ka hath para tha Phir bahir se Dr andar ay Aizal ko uthaya usy Pani dia usk liye yakhni tyar ki Phir Aizal uth kr gai Baker k sath Dada ki kabar par Wahan ja kr phuut phuut kr roi Baker se dekha na ja raha tha uska Kaleja phat raha tha Aizal ko rota dekh kr Baker ne kaha 
+"Ae mere Ism ki Malik mat ro, mat ro, mat ro" itna kehna tha k Aizal murhi surkh ankhon se Dekha Baker ko, ek Taweel wakt k liye nazryn mila kr mayuusi se taangy me bethi Baker ne apni ankhen saaf ki Taangy ki dusri taraf betha Wapis ghar gae apny Pury ghar me khamoshi ka alam Byti k Dil me chahat thi k baker usko galy lagay or Aizal ussy shikayat kr k roy Magar Aizal ne usko ijazat na di Baker ki chahat thi k Aizal ko seeny me samaa de taky uska dard kam ho Magar usko ijazat na thi Baker muhabat krta tha Aizal se Chand arsa guzra to Aizal bhi Dil haar bethi or muhabbat kr bethi magar kabhi bataya na usko, Darti thi k agr mene bata dia to kahin ye apny effort's kam na kr de, dusri taraf baker chahta tha K Aizal ko muhabat ho or mujy maluum ho jab to me apni chahat ka Izhar or bhi zada barha du Aizal k Dil me wo logo ka pyda kia hua khof hamesha mandrata tha.
+
+<hr>
+Kaafi arsa kaafi saal ghufran ne aizal ko hath tak na lagaya, Sirf ek table par beth kr khana khaty thy sar khwahishat puri krta tha bake ruski, usk baap yeni k Badshah se bhi zada pyar krta tha ussy. 
+
+<hr>
+Phir shadi hony k 10 saal bad Badshah ki mot ki khabar ai, byti ko khamosh dukh hua, dil me shikayat ka tokra jhuum raha tha, sunty hi mot ki khabar halky se ansu ay magar khudko sambhala, tangy me beth kr 2no mehel gae or janaza bhukta kr wapis aa gae.
+
+<hr>
+Badshah ka ek bhateeja tha jo aizal se muhabbat krta tha magar Badshah ki wja se kuch kr na sakta tha, ab jab chunky Badshah mar gya, Badshah ki apna saga byta na hony ki waja se badshahi bhateejy ko mili or badshahi milty hi usny hukum jari kia or kaha k baker ko mehel bulaya jay. Baker ko bulaya gya, bhateejy ne kaha K Aizal ko chorh do me tumhy dolat se mala maal kr dunga Baker ne saaf inkaar kr dia na socha na smjha or inkaar, bhateeja kehta Aizal ko chor do me tumy Mehel ka Wazeer bana dunga, kaha gya k kabhi nai Bhateeja kehta tumari me 3 shadiyan or krwaunga Aizal ko chor do, phir bhi inkaar. Bhateejy ne hukum jari kia k baker ko pakar kr zindaan me daal dia jay.
+
+<hr>
+Aizal is sab se nawakif k kya kia ja ra uski muhabat k sath Wo mazy se apny ghar me bethi rahi or intezar krti rahi Wahan Baker ko Badshah ne maara, khuub peeta. Kaha chorhogy to hi reha kr diye jaogy warna tarap tarap kr marogy, Baker ne siway intekaam ki ankhon k kuch na pysh kia, jab sham hui Aizal ghabra gai k abi tak ku nai aya Darwazy py dastak hui, ek bacha aya usny pucha k kya ap hi aizal ho? Isny kaha han me hi hun tum kon ho, to Kehta ye paros wali Aunty ne apki or apk shohar ki dawat ki hy to ap udr aa jayn, Aizal ko Jany se pehly Baker keh kr gya tha k mere any se pehly ghar se bahir kadam nai rakhna Usny mana kr dia kaha nai me nai aa sakti Bacha dawat de kr chala gya wo nai gai.
+
+<hr>
+Rat hui, aizal bechain, Darwazy k paas kursi rakh kr intezar kia k shaed ay uska mehbuub or wo darwaza kholy Aizal ko kursi par neend aa gai Wahan Baker, wo zindaan me maar khata raha, sari rat korhy lagty rahy chimtio se peeta gya, garm salakhyn lagai gain, Badan par na dekhy jany waly nishaan parh gae magar haar na mani usny to labo py sirf 3 lafz “Aizal meri hy”, ek bacha aya mehel se aizal k pas or kaha k ji ghufran ko maar diya gya hy, Aizal ko yakeen na aya Badshah ne bheja tha us bachy ko, Usny kaha nai tum jhuuty ho or bacha hony ki waja se uski bat par yakeen na kia or bas intezar kia uska.
+
+<hr>
+3 din guzarny k bad aizal ka dil khof se tarhap utha or wo mehel ki taraf nikal pari, Wahan phnchi to Badshah ne ek azeem khushamad se nawaza, Pakwaan banwany ka hukum dia hi tha k Aizal gussy se aag bagola ho pari or chilla k boli k kahan hy mera shohar, Badshah ki munafkat uski ankhon se chalak rahi thi, Usny kaha para hoga kisi kothy me orto k paas, akhir hamesha se yahi krta ayah y Ye alfaz bhateejy k munh se nikalny ki dyyr thi k zor se tamacha raseed hua Badshah k rukhsaar par, Pury Darbaar me sannata phyyl gya Bhateeja gussy me laal magar kuch kr na saka, Aizal dorhi or dhundny lagi apni Muhabat ko, jab zindaan phnchi to nazar pari Jahan hamary ghufran akhri sansyn le rahy thy, aizal ne dekha or chilla kr uska naam lia or uski taraf bhagi, Ghufran ko dekh kr esa laga k akhri sansyn le raha hy wo to ussy sambhla na gya, Aizal ne pucha ghufran se “Muhabbat krty ho?” usny apni halat ki taraf ishara kiya or kehna chah ra tha k muhabbat hi to krta hun k jany na diya apko hath se magar zuban se lafz nikaalny ki himmat na thi.
+
+<hr>
+2no hath barhay uski taraf, chehra pakra uska, ghufran k khuun se latpat honth, ghufran ne himmat jata kr pucha “apk kya haal hain” (Esi halat me bhi jo Haal puchy wohi to Mohib hy na Sarkar) Aizal ne kaha "Jo haal hamara hy wo tum kya jano Ghufran, haar gai Dil me bhi tum par" Itna kehna tha k honth chuum liye Rani ne Raja k Or esa laga k jese jaan me jaan aa gai ho Raja ne ashk bhari nazro se ansu liye dekha Rani ne kaha bas thora sa or sabar or me bahir le jaungi tummy, Itna sunna tha k Raja ki sansyn tham gai, sannata cha gya har taraf, Aizal jese sadmy me chali gai ho Cheekh maar kr kuch jo usk bap k wafadaar thy unko pukara Unho ne aa kr hath kholy Ghufran k Thanda parh gya Ghufran Hath kholy jab zanjheero me jakry hue To hathon me zanjheero k nishaan jese rach gae hon Gira zameen py hamara Azeem Mohib Badan me sans nai magar bagal me Jan thyri thi.
+
+<hr>
+Aizal ne hontho se sans phuunki k shayad uth jay uska Mehbuub Magar kya krty Kudrat ko kuch yun hi manzuur tha Ghufran na utha Aizal ro parhi nokro ne ghufran ko uthaya or tabeeb k pas le kr gae Badshah ko wazeer Jo k guzashta Badshah ka wafadar tha, usny giriftaar krwa lia najayz mansuuba banany par Aizal shifa khany k bahir thyri Ghufran ka intezar krti K tabhi Dr bahir aa kr kehta Ap ghar chali jayn hamy kuch wakt lagyga Aizal ne jany se mana kr dia, or bahir bethi rahi shifa khany k Dr andar apna kaam krty rahy Aizal ko gham k maary ansu liye neend aa chuki thi to Ayah usko utha kr mehel k ek kamry me le kr gai Rat hui jab Aizal ki ankh khuli usny khudko kamry me paya to dorhi shifa khany ki taraf Lekin Ayah ne na jany dia rokny ki koshesh ki k utny me hi pichy se ek nokar aya or kaha
+“Shehzadi Ghufran na raha”
+Itna sunna tha k Aizal k pyro taly zameen nikal gai Usko jese larza taari ho gya Dorhi shifa khany ki trf Girti simatti Ja kr dekha To ankhon se ansu ki maanyn barish si ho gai Cheekh kr boli Dr se Bacha lo isko Nai mar sakta wo asani se Usko kya Maluum K ye sab ek khel tha Shehzadi ko drany k liye Pichy se awaz ai 
+"ab apka hukum Hy to Aizal saheba ham apko kese chor kr ja sakty"
+Murh kr dekha to Ghufran muskurata hua Aizal ko dekh raha tha Shifa khany me khushi se sab jhuum uthy Aizal girgira kr Ghufran k seeny se lag kr ro pari Sabki ankhon me ansu, ye aizal or ghufran ka pehli bar tha ek dusry k seeny se lagna, phir Itna hi tha k asman bhi ro para or barsaat shuru ho gai.
+
+<hr>
+<h1 style="text-align: center;">Or is trah ek bar phir ikhtetaam e Nafrat hua chahta tha 😔🎀</h1>
+
+    </div>
+
+
+    
+
+</main>
+
+
+
+<!-- =====================================================
+     NAVIGATION
+===================================================== -->
+
+<div class="buttons">
+
+    <a href="index3.html"
+       class="button">
+
+        ← Library
+
+    </a>
+
+
+    <a href="novel2.html"
+       class="button">
+
+        Next Novel →
+
+    </a>
+
+</div>
+
+
+</body>
+
+</html>
