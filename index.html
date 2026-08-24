@@ -864,7 +864,7 @@ body{
         radial-gradient(
             circle at top,
             #ffeaf3,
-            #f8b6d2 55%,
+            #a8265c 55%,
             #efa1c4
         );
 }
@@ -872,7 +872,7 @@ body{
 #albumPage.show{
 
     display:block;
-
+    
     animation:albumAppear .8s ease;
 }
 
@@ -945,7 +945,7 @@ body{
 
     margin:auto;
 
-    display:grid;
+    
 
     grid-template-columns:
         repeat(3,1fr);
@@ -1122,7 +1122,7 @@ body{
     font-size:
         clamp(20px,4vw,30px);
 
-    color:#a91e56;
+    color:#b65d80;
 
     font-weight:700;
 
@@ -1595,6 +1595,20 @@ body{
     }
 }
 
+
+
+.memoryFolders{width:min(1100px,100%);margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.memoryFolder{border:none;padding:30px 20px;border-radius:25px;background:rgba(255,255,255,.78);box-shadow:0 15px 35px rgba(100,30,60,.15);cursor:pointer;color:#8e2450;font-family:"Fuzzy Bubbles",cursive;transition:transform .25s ease,box-shadow .25s ease}
+.memoryFolder:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 22px 45px rgba(100,30,60,.22)}
+.folderIcon{font-size:65px;margin-bottom:12px}
+.memoryFolder h2{font-size:25px;color:#a91e56}
+.memoryFolder p{margin-top:8px;font-family:"Poppins",sans-serif;font-size:14px}
+.folderGallery{width:100%}
+.backToFolders{display:block;margin:0 auto 30px;padding:13px 25px;border:none;border-radius:50px;background:#b51f59;color:white;font-family:"Fuzzy Bubbles",cursive;font-size:16px;font-weight:700;cursor:pointer}
+.folderPhotos{width:min(1100px,100%);margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+@media(max-width:700px){.memoryFolders{grid-template-columns:repeat(2,1fr);gap:15px}.memoryFolder{padding:22px 12px}.folderIcon{font-size:50px}.memoryFolder h2{font-size:20px}.folderPhotos{grid-template-columns:repeat(2,1fr);gap:15px}}
+@media(max-width:430px){.memoryFolders{grid-template-columns:1fr}.folderPhotos{grid-template-columns:1fr}}
+
 </style>
 
 </head>
@@ -1847,138 +1861,18 @@ body{
     </div>
 
 
-    <div class="album">
-
-
-        <div class="photo" style="--rotation:-1deg;">
-            <img src="img (1).png" alt="Memory 1">
+    <div class="album" id="album">
+        <div class="memoryFolders" id="memoryFolders">
+            <button class="memoryFolder" data-folder="1"><div class="folderIcon"></div><h2>Album 1</h2><p> 💗</p></button>
+            <button class="memoryFolder" data-folder="2"><div class="folderIcon"></div><h2>Album 2</h2><p> 💗</p></button>
+            <button class="memoryFolder" data-folder="3"><div class="folderIcon"></div><h2>Album 3</h2><p> 💗</p></button>
+            <button class="memoryFolder" data-folder="4"><div class="folderIcon"></div><h2>Album 4</h2><p> 💗</p></button>
+            <button class="memoryFolder" data-folder="5"><div class="folderIcon"></div><h2>Album 5</h2><p> 💗</p></button>
         </div>
-
-        <div class="photo" style="--rotation:1deg;">
-            <img src="img (2).png" alt="Memory 2">
+        <div class="folderGallery" id="folderGallery" style="display:none;">
+            <button class="backToFolders" id="backToFolders">← Back to Memories</button>
+            <div class="folderPhotos" id="folderPhotos"></div>
         </div>
-
-        <div class="photo" style="--rotation:-1deg;">
-            <img src="img (3).png" alt="Memory 3">
-        </div>
-
-        <div class="photo" style="--rotation:1deg;">
-            <img src="img (4).png" alt="Memory 4">
-        </div>
-
-        <div class="photo" style="--rotation:-1deg;">
-            <img src="img (5).png" alt="Memory 5">
-        </div>
-
-        <div class="photo" style="--rotation:1deg;">
-            <img src="img (6).png" alt="Memory 6">
-        </div>
-
-        <div class="photo" style="--rotation:-1deg;">
-            <img src="img (7).png" alt="Memory 7">
-        </div>
-
-        <div class="photo" style="--rotation:1deg;">
-            <img src="img (8).png" alt="Memory 8">
-        </div>
-
-        <div class="photo" style="--rotation:-1deg;">
-            <img src="img (9).png" alt="Memory 9">
-        </div>
-
-        <div class="photo" style="--rotation:1deg;">
-            <img src="img (10).png" alt="Memory 10">
-        </div>
-
-        <div class="photo" style="--rotation:-1deg;">
-            <img src="img (11).png" alt="Memory 11">
-        </div>
-
-        <div class="photo" style="--rotation:1deg;">
-            <img src="img (12).png" alt="Memory 12">
-        </div>
-
-        <div class="photo" style="--rotation:-1deg;">
-            <img src="img (13).png" alt="Memory 13">
-        </div>
-
-        <div class="photo" style="--rotation:1deg;">
-            <img src="img (14).png" alt="Memory 14">
-        </div>
-
-        <div class="photo" style="--rotation:-1deg;">
-            <img src="img (15).png" alt="Memory 15">
-        </div>
-
-        <div class="photo" style="--rotation:1deg;">
-            <img src="img (16).png" alt="Memory 16">
-        </div>
-
-        <div class="photo" style="--rotation:-1deg;">
-            <img src="img (17).png" alt="Memory 17">
-        </div>
-
-        <div class="photo" style="--rotation:1deg;">
-            <img src="img (18).jpg" alt="Memory 18">
-        </div>
-
-        <div class="photo" style="--rotation:-1deg;">
-            <img src="img (2).jpg" alt="Memory 19">
-        </div>
-
-        <div class="photo" style="--rotation:1deg;">
-            <img src="img (3).jpg" alt="Memory 20">
-        </div>
-
-        <div class="photo" style="--rotation:-1deg;">
-            <img src="img (4).jpg" alt="Memory 21">
-        </div>
-
-        <div class="photo" style="--rotation:1deg;">
-            <img src="img (5).jpg" alt="Memory 22">
-        </div>
-
-        <div class="photo" style="--rotation:-1deg;">
-            <img src="img (6).jpg" alt="Memory 23">
-        </div>
-
-        <div class="photo" style="--rotation:1deg;">
-            <img src="img (7).jpg" alt="Memory 24">
-        </div>
-
-        <div class="photo" style="--rotation:-1deg;">
-            <img src="img (8).jpg" alt="Memory 25">
-        </div>
-
-        <div class="photo" style="--rotation:1deg;">
-            <img src="img (9).jpg" alt="Memory 26">
-        </div>
-
-        <div class="photo" style="--rotation:-1deg;">
-            <img src="img (10).jpg" alt="Memory 27">
-        </div>
-
-        <div class="photo" style="--rotation:1deg;">
-            <img src="img (11).jpg" alt="Memory 28">
-        </div>
-
-        <div class="photo" style="--rotation:-1deg;">
-            <img src="img (12).jpg" alt="Memory 29">
-        </div>
-
-        <div class="photo" style="--rotation:1deg;">
-            <img src="img (13).jpg" alt="Memory 30">
-        </div>
-
-        <div class="photo" style="--rotation:-1deg;">
-            <img src="img (14).jpg" alt="Memory 31">
-        </div>
-
-        <div class="photo" style="--rotation:1deg;">
-            <img src="img (15).jpg" alt="Memory 32">
-        </div>
-
-
     </div>
 
 
@@ -2544,10 +2438,476 @@ yesBtn.addEventListener(
    PHOTO VIEWER
 ===================================================== */
 
-const photoElements =
-    Array.from(
-        document.querySelectorAll(".photo img")
-    );
+/* =====================================================
+   MEMORY FOLDERS
+===================================================== */
+const memoryFolderScreen=document.getElementById("memoryFolders");
+const folderGallery=document.getElementById("folderGallery");
+const folderPhotos=document.getElementById("folderPhotos");
+const backToFolders=document.getElementById("backToFolders");
+const memoryData={
+    1:[
+        "images/Memories 1/memory-001.jpg",
+        "images/Memories 1/memory-002.png",
+        "images/Memories 1/memory-003.webp",
+        "images/Memories 1/memory-004.jpg",
+        "images/Memories 1/memory-005.png",
+        "images/Memories 1/memory-006.jpg",
+        "images/Memories 1/memory-007.png",
+        "images/Memories 1/memory-008.jpg",
+        "images/Memories 1/memory-009.png",
+        "images/Memories 1/memory-010.jpg",
+        "images/Memories 1/memory-011.png",
+        "images/Memories 1/memory-012.jpg",
+        "images/Memories 1/memory-013.png",
+        "images/Memories 1/memory-014.jpg",
+        "images/Memories 1/memory-015.png",
+        "images/Memories 1/memory-016.jpg",
+        "images/Memories 1/memory-017.png",
+        "images/Memories 1/memory-018.jpg",
+        "images/Memories 1/memory-019.png",
+        "images/Memories 1/memory-020.jpg",
+        "images/Memories 1/memory-021.png",
+        "images/Memories 1/memory-022.jpg",
+        "images/Memories 1/memory-023.png",
+        "images/Memories 1/memory-024.png",
+        "images/Memories 1/memory-025.jpg",
+        "images/Memories 1/memory-026.png",
+        "images/Memories 1/memory-027.png",
+        "images/Memories 1/memory-028.png",
+        "images/Memories 1/memory-029.png",
+        "images/Memories 1/memory-030.png",
+        "images/Memories 1/memory-031.png",
+        "images/Memories 1/memory-032.png",
+        "images/Memories 1/memory-033.png",
+        "images/Memories 1/memory-034.png",
+        "images/Memories 1/memory-035.png",
+        "images/Memories 1/memory-036.png",
+        "images/Memories 1/memory-037.jpg",
+        "images/Memories 1/memory-038.png",
+        "images/Memories 1/memory-039.png",
+        "images/Memories 1/memory-040.png",
+        "images/Memories 1/memory-041.png",
+        "images/Memories 1/memory-042.png",
+        "images/Memories 1/memory-043.png",
+        "images/Memories 1/memory-044.png",
+        "images/Memories 1/memory-045.png",
+        "images/Memories 1/memory-046.png",
+        "images/Memories 1/memory-047.png",
+        "images/Memories 1/memory-048.png",
+        "images/Memories 1/memory-049.jpg",
+        "images/Memories 1/memory-050.png",
+        "images/Memories 1/memory-051.png",
+        "images/Memories 1/memory-052.png",
+        "images/Memories 1/memory-053.png",
+        "images/Memories 1/memory-054.png",
+        "images/Memories 1/memory-055.png",
+        "images/Memories 1/memory-056.png",
+        "images/Memories 1/memory-057.png",
+        "images/Memories 1/memory-058.png",
+        "images/Memories 1/memory-059.png",
+        "images/Memories 1/memory-060.png",
+        "images/Memories 1/memory-061.jpg",
+        "images/Memories 1/memory-062.png",
+        "images/Memories 1/memory-063.png",
+        "images/Memories 1/memory-064.png",
+        "images/Memories 1/memory-065.png",
+        "images/Memories 1/memory-066.png",
+        "images/Memories 1/memory-067.png",
+        "images/Memories 1/memory-068.png",
+        "images/Memories 1/memory-069.png",
+        "images/Memories 1/memory-070.png",
+        "images/Memories 1/memory-071.png",
+        "images/Memories 1/memory-072.png",
+        "images/Memories 1/memory-073.jpg",
+        "images/Memories 1/memory-074.png",
+        "images/Memories 1/memory-075.png",
+        "images/Memories 1/memory-076.png",
+        "images/Memories 1/memory-077.png",
+        "images/Memories 1/memory-078.png",
+        "images/Memories 1/memory-079.png",
+        "images/Memories 1/memory-080.png",
+        "images/Memories 1/memory-081.png",
+        "images/Memories 1/memory-082.png",
+        "images/Memories 1/memory-083.png",
+        "images/Memories 1/memory-084.png",
+        "images/Memories 1/memory-085.jpg",
+        "images/Memories 1/memory-086.png",
+        "images/Memories 1/memory-087.png",
+        "images/Memories 1/memory-088.png",
+        "images/Memories 1/memory-089.png",
+        "images/Memories 1/memory-090.png",
+        "images/Memories 1/memory-091.png",
+        "images/Memories 1/memory-092.png",
+        "images/Memories 1/memory-093.png",
+        "images/Memories 1/memory-094.png",
+        "images/Memories 1/memory-095.png",
+        "images/Memories 1/memory-096.png",
+        "images/Memories 1/memory-097.jpg",
+        "images/Memories 1/memory-098.png",
+        "images/Memories 1/memory-099.png",
+        "images/Memories 1/memory-100.png",
+    ],
+    2:[
+        "images/Memories 2/memory-101.png",
+        "images/Memories 2/memory-102.png",
+        "images/Memories 2/memory-103.png",
+        "images/Memories 2/memory-104.png",
+        "images/Memories 2/memory-105.png",
+        "images/Memories 2/memory-106.png",
+        "images/Memories 2/memory-107.png",
+        "images/Memories 2/memory-108.png",
+        "images/Memories 2/memory-109.jpg",
+        "images/Memories 2/memory-110.png",
+        "images/Memories 2/memory-111.png",
+        "images/Memories 2/memory-112.png",
+        "images/Memories 2/memory-113.png",
+        "images/Memories 2/memory-114.png",
+        "images/Memories 2/memory-115.png",
+        "images/Memories 2/memory-116.png",
+        "images/Memories 2/memory-117.png",
+        "images/Memories 2/memory-118.png",
+        "images/Memories 2/memory-119.png",
+        "images/Memories 2/memory-120.png",
+        "images/Memories 2/memory-121.jpg",
+        "images/Memories 2/memory-122.png",
+        "images/Memories 2/memory-123.png",
+        "images/Memories 2/memory-124.png",
+        "images/Memories 2/memory-125.png",
+        "images/Memories 2/memory-126.png",
+        "images/Memories 2/memory-127.png",
+        "images/Memories 2/memory-128.png",
+        "images/Memories 2/memory-129.png",
+        "images/Memories 2/memory-130.png",
+        "images/Memories 2/memory-131.png",
+        "images/Memories 2/memory-132.png",
+        "images/Memories 2/memory-133.jpg",
+        "images/Memories 2/memory-134.png",
+        "images/Memories 2/memory-135.webp",
+        "images/Memories 2/memory-136.jpg",
+        "images/Memories 2/memory-137.png",
+        "images/Memories 2/memory-138.png",
+        "images/Memories 2/memory-139.png",
+        "images/Memories 2/memory-140.png",
+        "images/Memories 2/memory-141.png",
+        "images/Memories 2/memory-142.png",
+        "images/Memories 2/memory-143.png",
+        "images/Memories 2/memory-144.png",
+        "images/Memories 2/memory-145.png",
+        "images/Memories 2/memory-146.png",
+        "images/Memories 2/memory-147.png",
+        "images/Memories 2/memory-148.jpg",
+        "images/Memories 2/memory-149.png",
+        "images/Memories 2/memory-150.png",
+        "images/Memories 2/memory-151.png",
+        "images/Memories 2/memory-152.png",
+        "images/Memories 2/memory-153.png",
+        "images/Memories 2/memory-154.png",
+        "images/Memories 2/memory-155.png",
+        "images/Memories 2/memory-156.png",
+        "images/Memories 2/memory-157.png",
+        "images/Memories 2/memory-158.png",
+        "images/Memories 2/memory-159.png",
+        "images/Memories 2/memory-160.jpg",
+        "images/Memories 2/memory-161.png",
+        "images/Memories 2/memory-162.png",
+        "images/Memories 2/memory-163.png",
+        "images/Memories 2/memory-164.png",
+        "images/Memories 2/memory-165.png",
+        "images/Memories 2/memory-166.png",
+        "images/Memories 2/memory-167.png",
+        "images/Memories 2/memory-168.png",
+        "images/Memories 2/memory-169.png",
+        "images/Memories 2/memory-170.png",
+        "images/Memories 2/memory-171.png",
+        "images/Memories 2/memory-172.jpg",
+        "images/Memories 2/memory-173.png",
+        "images/Memories 2/memory-174.png",
+        "images/Memories 2/memory-175.png",
+        "images/Memories 2/memory-176.png",
+        "images/Memories 2/memory-177.png",
+        "images/Memories 2/memory-178.png",
+        "images/Memories 2/memory-179.png",
+        "images/Memories 2/memory-180.png",
+        "images/Memories 2/memory-181.png",
+        "images/Memories 2/memory-182.png",
+        "images/Memories 2/memory-183.png",
+        "images/Memories 2/memory-184.jpg",
+        "images/Memories 2/memory-185.png",
+        "images/Memories 2/memory-186.png",
+        "images/Memories 2/memory-187.png",
+        "images/Memories 2/memory-188.png",
+        "images/Memories 2/memory-189.png",
+        "images/Memories 2/memory-190.png",
+        "images/Memories 2/memory-191.png",
+        "images/Memories 2/memory-192.png",
+        "images/Memories 2/memory-193.png",
+        "images/Memories 2/memory-194.png",
+        "images/Memories 2/memory-195.png",
+        "images/Memories 2/memory-196.jpg",
+        "images/Memories 2/memory-197.png",
+        "images/Memories 2/memory-198.png",
+        "images/Memories 2/memory-199.png",
+        "images/Memories 2/memory-200.png",
+    ],
+    3:[
+        "images/Memories 3/memory-201.png",
+        "images/Memories 3/memory-202.png",
+        "images/Memories 3/memory-203.png",
+        "images/Memories 3/memory-204.png",
+        "images/Memories 3/memory-205.png",
+        "images/Memories 3/memory-206.png",
+        "images/Memories 3/memory-207.png",
+        "images/Memories 3/memory-208.jpg",
+        "images/Memories 3/memory-209.png",
+        "images/Memories 3/memory-210.png",
+        "images/Memories 3/memory-211.png",
+        "images/Memories 3/memory-212.png",
+        "images/Memories 3/memory-213.png",
+        "images/Memories 3/memory-214.png",
+        "images/Memories 3/memory-215.png",
+        "images/Memories 3/memory-216.png",
+        "images/Memories 3/memory-217.png",
+        "images/Memories 3/memory-218.png",
+        "images/Memories 3/memory-219.png",
+        "images/Memories 3/memory-220.jpg",
+        "images/Memories 3/memory-221.png",
+        "images/Memories 3/memory-222.png",
+        "images/Memories 3/memory-223.png",
+        "images/Memories 3/memory-224.png",
+        "images/Memories 3/memory-225.png",
+        "images/Memories 3/memory-226.png",
+        "images/Memories 3/memory-227.png",
+        "images/Memories 3/memory-228.png",
+        "images/Memories 3/memory-229.png",
+        "images/Memories 3/memory-230.png",
+        "images/Memories 3/memory-231.png",
+        "images/Memories 3/memory-232.jpg",
+        "images/Memories 3/memory-233.png",
+        "images/Memories 3/memory-234.png",
+        "images/Memories 3/memory-235.png",
+        "images/Memories 3/memory-236.png",
+        "images/Memories 3/memory-237.png",
+        "images/Memories 3/memory-238.png",
+        "images/Memories 3/memory-239.png",
+        "images/Memories 3/memory-240.png",
+        "images/Memories 3/memory-241.png",
+        "images/Memories 3/memory-242.png",
+        "images/Memories 3/memory-243.png",
+        "images/Memories 3/memory-244.jpg",
+        "images/Memories 3/memory-245.png",
+        "images/Memories 3/memory-246.png",
+        "images/Memories 3/memory-247.png",
+        "images/Memories 3/memory-248.png",
+        "images/Memories 3/memory-249.png",
+        "images/Memories 3/memory-250.png",
+        "images/Memories 3/memory-251.png",
+        "images/Memories 3/memory-252.png",
+        "images/Memories 3/memory-253.png",
+        "images/Memories 3/memory-254.png",
+        "images/Memories 3/memory-255.png",
+        "images/Memories 3/memory-256.jpg",
+        "images/Memories 3/memory-257.png",
+        "images/Memories 3/memory-258.webp",
+        "images/Memories 3/memory-259.jpg",
+        "images/Memories 3/memory-260.png",
+        "images/Memories 3/memory-261.png",
+        "images/Memories 3/memory-262.png",
+        "images/Memories 3/memory-263.png",
+        "images/Memories 3/memory-264.png",
+        "images/Memories 3/memory-265.png",
+        "images/Memories 3/memory-266.png",
+        "images/Memories 3/memory-267.jpg",
+        "images/Memories 3/memory-268.png",
+        "images/Memories 3/memory-269.jpg",
+        "images/Memories 3/memory-270.png",
+        "images/Memories 3/memory-271.jpg",
+        "images/Memories 3/memory-272.png",
+        "images/Memories 3/memory-273.jpg",
+        "images/Memories 3/memory-274.png",
+        "images/Memories 3/memory-275.jpg",
+        "images/Memories 3/memory-276.png",
+        "images/Memories 3/memory-277.jpg",
+        "images/Memories 3/memory-278.png",
+        "images/Memories 3/memory-279.jpg",
+        "images/Memories 3/memory-280.png",
+        "images/Memories 3/memory-281.jpg",
+        "images/Memories 3/memory-282.png",
+        "images/Memories 3/memory-283.jpg",
+        "images/Memories 3/memory-284.png",
+        "images/Memories 3/memory-285.jpg",
+        "images/Memories 3/memory-286.png",
+        "images/Memories 3/memory-287.jpg",
+        "images/Memories 3/memory-288.png",
+        "images/Memories 3/memory-289.jpg",
+        "images/Memories 3/memory-290.png",
+        "images/Memories 3/memory-291.jpg",
+        "images/Memories 3/memory-292.png",
+        "images/Memories 3/memory-293.jpg",
+        "images/Memories 3/memory-294.png",
+        "images/Memories 3/memory-295.jpg",
+        "images/Memories 3/memory-296.png",
+        "images/Memories 3/memory-297.jpg",
+        "images/Memories 3/memory-298.png",
+        "images/Memories 3/memory-299.jpg",
+        "images/Memories 3/memory-300.png",
+    ],
+    4:[
+        "images/Memories 4/memory-301.jpg",
+        "images/Memories 4/memory-302.png",
+        "images/Memories 4/memory-303.jpg",
+        "images/Memories 4/memory-304.png",
+        "images/Memories 4/memory-305.jpg",
+        "images/Memories 4/memory-306.png",
+        "images/Memories 4/memory-307.jpg",
+        "images/Memories 4/memory-308.png",
+        "images/Memories 4/memory-309.jpg",
+        "images/Memories 4/memory-310.png",
+        "images/Memories 4/memory-311.jpg",
+        "images/Memories 4/memory-312.png",
+        "images/Memories 4/memory-313.jpg",
+        "images/Memories 4/memory-314.png",
+        "images/Memories 4/memory-315.jpg",
+        "images/Memories 4/memory-316.png",
+        "images/Memories 4/memory-317.jpg",
+        "images/Memories 4/memory-318.png",
+        "images/Memories 4/memory-319.jpg",
+        "images/Memories 4/memory-320.png",
+        "images/Memories 4/memory-321.jpg",
+        "images/Memories 4/memory-322.png",
+        "images/Memories 4/memory-323.jpg",
+        "images/Memories 4/memory-324.png",
+        "images/Memories 4/memory-325.jpg",
+        "images/Memories 4/memory-326.png",
+        "images/Memories 4/memory-327.jpg",
+        "images/Memories 4/memory-328.png",
+        "images/Memories 4/memory-329.jpg",
+        "images/Memories 4/memory-330.png",
+        "images/Memories 4/memory-331.jpg",
+        "images/Memories 4/memory-332.png",
+        "images/Memories 4/memory-333.jpg",
+        "images/Memories 4/memory-334.png",
+        "images/Memories 4/memory-335.jpg",
+        "images/Memories 4/memory-336.png",
+        "images/Memories 4/memory-337.jpg",
+        "images/Memories 4/memory-338.png",
+        "images/Memories 4/memory-339.jpg",
+        "images/Memories 4/memory-340.png",
+        "images/Memories 4/memory-341.jpg",
+        "images/Memories 4/memory-342.png",
+        "images/Memories 4/memory-343.jpg",
+        "images/Memories 4/memory-344.png",
+        "images/Memories 4/memory-345.jpg",
+        "images/Memories 4/memory-346.png",
+        "images/Memories 4/memory-347.jpg",
+        "images/Memories 4/memory-348.png",
+        "images/Memories 4/memory-349.jpg",
+        "images/Memories 4/memory-350.png",
+        "images/Memories 4/memory-351.jpg",
+        "images/Memories 4/memory-352.png",
+        "images/Memories 4/memory-353.jpg",
+        "images/Memories 4/memory-354.png",
+        "images/Memories 4/memory-355.jpg",
+        "images/Memories 4/memory-356.png",
+        "images/Memories 4/memory-357.jpg",
+        "images/Memories 4/memory-358.png",
+        "images/Memories 4/memory-359.jpg",
+        "images/Memories 4/memory-360.png",
+        "images/Memories 4/memory-361.jpg",
+        "images/Memories 4/memory-362.png",
+        "images/Memories 4/memory-363.jpg",
+        "images/Memories 4/memory-364.png",
+        "images/Memories 4/memory-365.jpg",
+        "images/Memories 4/memory-366.png",
+        "images/Memories 4/memory-367.jpg",
+        "images/Memories 4/memory-368.png",
+        "images/Memories 4/memory-369.jpg",
+        "images/Memories 4/memory-370.png",
+        "images/Memories 4/memory-371.jpg",
+        "images/Memories 4/memory-372.png",
+        "images/Memories 4/memory-373.jpg",
+        "images/Memories 4/memory-374.png",
+        "images/Memories 4/memory-375.jpg",
+        "images/Memories 4/memory-376.png",
+        "images/Memories 4/memory-377.jpg",
+        "images/Memories 4/memory-378.png",
+        "images/Memories 4/memory-379.jpg",
+        "images/Memories 4/memory-380.png",
+        "images/Memories 4/memory-381.jpg",
+        "images/Memories 4/memory-382.png",
+        "images/Memories 4/memory-383.jpg",
+        "images/Memories 4/memory-384.png",
+        "images/Memories 4/memory-385.jpg",
+        "images/Memories 4/memory-386.png",
+        "images/Memories 4/memory-387.jpg",
+        "images/Memories 4/memory-388.png",
+        "images/Memories 4/memory-389.jpg",
+        "images/Memories 4/memory-390.png",
+        "images/Memories 4/memory-391.jpg",
+        "images/Memories 4/memory-392.png",
+        "images/Memories 4/memory-393.jpg",
+        "images/Memories 4/memory-394.png",
+        "images/Memories 4/memory-395.jpg",
+        "images/Memories 4/memory-396.png",
+        "images/Memories 4/memory-397.jpg",
+        "images/Memories 4/memory-398.png",
+        "images/Memories 4/memory-399.jpg",
+        "images/Memories 4/memory-400.png",
+    ],
+    5:[
+        "images/Memories 5/memory-401.jpg",
+        "images/Memories 5/memory-402.png",
+        "images/Memories 5/memory-403.jpg",
+        "images/Memories 5/memory-404.png",
+        "images/Memories 5/memory-405.jpg",
+        "images/Memories 5/memory-406.png",
+        "images/Memories 5/memory-407.jpg",
+        "images/Memories 5/memory-408.png",
+        "images/Memories 5/memory-409.jpg",
+        "images/Memories 5/memory-410.png",
+        "images/Memories 5/memory-411.jpg",
+        "images/Memories 5/memory-412.png",
+        "images/Memories 5/memory-413.jpg",
+        "images/Memories 5/memory-414.png",
+        "images/Memories 5/memory-415.jpg",
+        "images/Memories 5/memory-416.png",
+    ],
+};
+
+let photoElements=[];
+
+function showMemoryFolder(n){
+    folderPhotos.innerHTML="";
+    memoryData[n].forEach((file,index)=>{
+        const card=document.createElement("div");
+        card.className="photo";
+        card.style.setProperty("--rotation",index%2===0?"-1deg":"1deg");
+        const img=document.createElement("img");
+        img.src=file;
+        img.alt=`Memory ${index+1}`;
+        img.loading=index<6?"eager":"lazy";
+        img.decoding="async";
+        card.appendChild(img);
+        folderPhotos.appendChild(card);
+        setTimeout(()=>card.classList.add("visible"),index*25);
+    });
+    photoElements=Array.from(folderPhotos.querySelectorAll("img"));
+    memoryFolderScreen.style.display="none";
+    folderGallery.style.display="block";
+    window.scrollTo({top:0,behavior:"smooth"});
+}
+document.querySelectorAll(".memoryFolder").forEach(btn=>{
+    btn.addEventListener("click",()=>showMemoryFolder(Number(btn.dataset.folder)));
+});
+backToFolders.addEventListener("click",()=>{
+    folderGallery.style.display="none";
+    memoryFolderScreen.style.display="grid";
+    folderPhotos.innerHTML="";
+    photoElements=[];
+    window.scrollTo({top:0,behavior:"smooth"});
+});
+
+
 
 
 const imageViewer =
@@ -2632,20 +2992,12 @@ function closeImage(){
    CLICK PHOTOS
 ===================================================== */
 
-photoElements.forEach(
-    (photo,index) => {
-
-        photo.addEventListener(
-            "click",
-            () => {
-
-                openImage(index);
-
-            }
-        );
-
-    }
-);
+folderPhotos.addEventListener("click",(event)=>{
+    const photo=event.target.closest("img");
+    if(!photo)return;
+    const index=photoElements.indexOf(photo);
+    if(index!==-1)openImage(index);
+});
 
 
 /* =====================================================
